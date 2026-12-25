@@ -1,0 +1,66 @@
+<!doctype html><meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Greenhouse</title>
+<style>
+body { font: 16px system-ui; margin: 0; padding: 16px;
+       background: #f6f4ee; color: #17211f }
+h1 { font-size: 20px; margin: 0 0 12px }
+#tiles { display: grid; gap: 10px;
+         grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)) }
+.tile { background: #fff; border-radius: 10px; padding: 12px;
+        border-left: 6px solid #5b7f6b; cursor: pointer }
+.tile.bad { border-color: #a2431f }
+.tile.old { opacity: .45 }
+.tile b { display: block; font-size: 22px }
+svg { width: 100%; height: 260px; background: #fff;
+      border-radius: 10px; margin-top: 14px }
+text { font-size: 13px; fill: #5b7f6b }
+</style>
+<h1>Greenhouse <span id="when"></span></h1>
+<div id="tiles"></div>
+<svg id="chart" viewBox="0 0 800 260"></svg>
+<script>
+const LIMITS = { t: ["Air", "°C", 12, 30], rh: ["Humidity", "%", 50, 90],
+  vpd: ["VPD", "kPa", 0.3, 1.5], co2: ["CO₂", "ppm", 300, 1400],
+  leaf: ["Leaf", "°C", 12, 30], soil: ["Soil water", "%", 35, 90] };
+let shown = ["climate1", "t"];
+
+async function draw() {
+  const rows = await (await fetch("/now")).json();
+  const tiles = rows.filter(r => LIMITS[r.name]).map(r => {
+    const [label, unit, low, high] = LIMITS[r.name];
+    const div = document.createElement("div");
+    const old = Date.now() / 1000 - r.time > 600;
+    div.className = "tile" + (r.value < low || r.value > high
+      ? " bad" : "") + (old ? " old" : "");
+    div.textContent = `${label}, ${r.node}`;
+    const big = document.createElement("b");
+    big.textContent = r.value.toFixed(
+      r.value < 10 ? 2 : r.value < 100 ? 1 : 0) + " " + unit;
+    div.append(big);
+    div.onclick = () => { shown = [r.node, r.name]; draw(); };
+    return div;
+  });
+  document.getElementById("tiles").replaceChildren(...tiles);
+  const [node, name] = shown.map(encodeURIComponent);
+  const s = await (await fetch(
+    `/series?node=${node}&name=${name}&hours=48`)).json();
+  if (s.length < 2) return;
+  const [label, unit, low, high] = LIMITS[shown[1]];
+  const top = Math.max(high, ...s.map(p => p[3]));
+  const bottom = Math.min(low, ...s.map(p => p[2]));
+  const x = t => 800 * (t - s[0][0]) / (s.at(-1)[0] - s[0][0]);
+  const y = v => 245 - 230 * (v - bottom) / (top - bottom);
+  const line = s.map(p => `${x(p[0])},${y(p[1])}`).join(" ");
+  document.getElementById("chart").innerHTML =
+    `<rect x="0" y="${y(high)}" width="800" fill="#e6eee6"
+       height="${y(low) - y(high)}"/>
+     <polyline points="${line}" fill="none" stroke="#33698c"
+       stroke-width="2"/>
+     <text x="6" y="${y(high) + 15}">${high} ${unit}</text>
+     <text x="6" y="${y(low) - 6}">${low} ${unit}</text>`;
+  document.getElementById("when").textContent =
+    `${label.toLowerCase()}, last 48 hours`;
+}
+draw(); setInterval(draw, 30000);
+</script>

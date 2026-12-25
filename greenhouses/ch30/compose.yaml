@@ -1,0 +1,22 @@
+services:
+  broker:
+    image: eclipse-mosquitto:2
+    restart: unless-stopped
+    ports: ["1883:1883"]
+    volumes: ["./mosquitto:/mosquitto/config", "broker:/mosquitto/data"]
+  store:
+    build: .
+    command: python store.py broker /data/house.db
+    environment: ["MQTT_PASSWORD=${MQTT_PASSWORD}"]
+    restart: unless-stopped
+    depends_on: [broker]
+    volumes: ["data:/data", "./backup:/backup"]
+  dashboard:
+    build: .
+    command: python dashboard.py /data/house.db
+    restart: unless-stopped
+    ports: ["8080:8080"]
+    volumes: ["data:/data"]
+volumes:
+  broker:
+  data:

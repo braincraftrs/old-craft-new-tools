@@ -1,0 +1,2586 @@
+[
+ {
+  "name": "Tomato",
+  "latin": "Solanum lycopersicum",
+  "group": "fruit",
+  "day": [
+   20.0,
+   26.0
+  ],
+  "night": [
+   15.0,
+   18.0
+  ],
+  "damage": 5.0,
+  "vpd": [
+   0.5,
+   1.2
+  ],
+  "dli": [
+   15.0,
+   25.0
+  ],
+  "ec": [
+   2.0,
+   4.0
+  ],
+  "ph": [
+   5.8,
+   6.5
+  ],
+  "water": 6.0,
+  "germ": 25.0,
+  "nursery": 45.0,
+  "to_harvest": [
+   65.0,
+   75.0
+  ],
+  "weeks": [
+   10.0,
+   20.0
+  ],
+  "density": [
+   2.2,
+   3.0
+  ],
+  "yield": [
+   8.0,
+   18.0
+  ],
+  "height": [
+   200.0,
+   300.0
+  ],
+  "difficulty": 3,
+  "tech": 5,
+  "price": [
+   2.0,
+   3.5
+  ],
+  "note": "The reference crop of this book. Forgives mistakes, pays for good climate, and every sensor in Part 5 has something to say about it.",
+  "sow": [
+   [
+    2.0,
+    3.3
+   ]
+  ],
+  "plant": [
+   [
+    4.0,
+    5.0
+   ]
+  ],
+  "pick": [
+   [
+    6.4,
+    10.5
+   ]
+  ],
+  "sell_per_week": 60
+ },
+ {
+  "name": "Cherry tomato",
+  "latin": "S. lycopersicum var. cerasiforme",
+  "group": "fruit",
+  "day": [
+   20.0,
+   26.0
+  ],
+  "night": [
+   15.0,
+   18.0
+  ],
+  "damage": 5.0,
+  "vpd": [
+   0.5,
+   1.2
+  ],
+  "dli": [
+   15.0,
+   25.0
+  ],
+  "ec": [
+   2.5,
+   4.0
+  ],
+  "ph": [
+   5.8,
+   6.5
+  ],
+  "water": 6.0,
+  "germ": 25.0,
+  "nursery": 45.0,
+  "to_harvest": [
+   60.0,
+   70.0
+  ],
+  "weeks": [
+   12.0,
+   22.0
+  ],
+  "density": [
+   2.2,
+   3.0
+  ],
+  "yield": [
+   5.0,
+   11.0
+  ],
+  "height": [
+   220.0,
+   350.0
+  ],
+  "difficulty": 2,
+  "tech": 5,
+  "price": [
+   3.5,
+   7.0
+  ],
+  "note": "Half the kilos of a big tomato at twice the price. Picking takes the time you saved.",
+  "sow": [
+   [
+    2.0,
+    3.3
+   ]
+  ],
+  "plant": [
+   [
+    4.0,
+    5.0
+   ]
+  ],
+  "pick": [
+   [
+    6.2,
+    10.7
+   ]
+  ],
+  "sell_per_week": 25
+ },
+ {
+  "name": "Cucumber",
+  "latin": "Cucumis sativus",
+  "group": "fruit",
+  "day": [
+   21.0,
+   28.0
+  ],
+  "night": [
+   17.0,
+   20.0
+  ],
+  "damage": 10.0,
+  "vpd": [
+   0.4,
+   1.0
+  ],
+  "dli": [
+   15.0,
+   25.0
+  ],
+  "ec": [
+   1.7,
+   2.4
+  ],
+  "ph": [
+   5.5,
+   6.0
+  ],
+  "water": 7.0,
+  "germ": 28.0,
+  "nursery": 25.0,
+  "to_harvest": [
+   30.0,
+   40.0
+  ],
+  "weeks": [
+   8.0,
+   14.0
+  ],
+  "density": [
+   1.5,
+   2.2
+  ],
+  "yield": [
+   8.0,
+   20.0
+  ],
+  "height": [
+   200.0,
+   300.0
+  ],
+  "difficulty": 3,
+  "tech": 5,
+  "price": [
+   1.0,
+   2.5
+  ],
+  "note": "The fastest money of the fruit crops and the thirstiest. A dry afternoon costs you a week. Choose parthenocarpic types, which set fruit without bees.",
+  "sow": [
+   [
+    3.5,
+    4.6
+   ]
+  ],
+  "plant": [
+   [
+    4.6,
+    5.6
+   ]
+  ],
+  "pick": [
+   [
+    6.0,
+    9.7
+   ]
+  ],
+  "sell_per_week": 45
+ },
+ {
+  "name": "Sweet pepper",
+  "latin": "Capsicum annuum",
+  "group": "fruit",
+  "day": [
+   21.0,
+   26.0
+  ],
+  "night": [
+   16.0,
+   19.0
+  ],
+  "damage": 8.0,
+  "vpd": [
+   0.5,
+   1.0
+  ],
+  "dli": [
+   15.0,
+   25.0
+  ],
+  "ec": [
+   2.0,
+   3.0
+  ],
+  "ph": [
+   5.8,
+   6.3
+  ],
+  "water": 4.0,
+  "germ": 28.0,
+  "nursery": 60.0,
+  "to_harvest": [
+   65.0,
+   80.0
+  ],
+  "weeks": [
+   12.0,
+   18.0
+  ],
+  "density": [
+   3.0,
+   4.0
+  ],
+  "yield": [
+   4.0,
+   9.0
+  ],
+  "height": [
+   90.0,
+   200.0
+  ],
+  "difficulty": 3,
+  "tech": 4,
+  "price": [
+   1.5,
+   3.0
+  ],
+  "note": "Slow start, long calm season. Flowers fall off above about 32 °C and in dull weeks.",
+  "sow": [
+   [
+    1.9,
+    2.7
+   ]
+  ],
+  "plant": [
+   [
+    4.3,
+    5.3
+   ]
+  ],
+  "pick": [
+   [
+    6.7,
+    10.6
+   ]
+  ],
+  "sell_per_week": 25
+ },
+ {
+  "name": "Chilli pepper",
+  "latin": "Capsicum spp.",
+  "group": "fruit",
+  "day": [
+   21.0,
+   28.0
+  ],
+  "night": [
+   16.0,
+   20.0
+  ],
+  "damage": 8.0,
+  "vpd": [
+   0.5,
+   1.2
+  ],
+  "dli": [
+   15.0,
+   25.0
+  ],
+  "ec": [
+   1.8,
+   2.8
+  ],
+  "ph": [
+   5.8,
+   6.3
+  ],
+  "water": 4.0,
+  "germ": 29.0,
+  "nursery": 65.0,
+  "to_harvest": [
+   70.0,
+   110.0
+  ],
+  "weeks": [
+   10.0,
+   18.0
+  ],
+  "density": [
+   2.5,
+   4.0
+  ],
+  "yield": [
+   2.0,
+   5.0
+  ],
+  "height": [
+   60.0,
+   150.0
+  ],
+  "difficulty": 2,
+  "tech": 4,
+  "price": [
+   6.0,
+   15.0
+  ],
+  "note": "Few kilos, high price, dries and stores well. Peppers, another book in this series, covers the varieties.",
+  "sow": [
+   [
+    1.5,
+    2.5
+   ]
+  ],
+  "plant": [
+   [
+    4.3,
+    5.3
+   ]
+  ],
+  "pick": [
+   [
+    7.0,
+    10.8
+   ]
+  ],
+  "sell_per_week": 4
+ },
+ {
+  "name": "Aubergine",
+  "latin": "Solanum melongena",
+  "group": "fruit",
+  "day": [
+   22.0,
+   28.0
+  ],
+  "night": [
+   17.0,
+   20.0
+  ],
+  "damage": 10.0,
+  "vpd": [
+   0.5,
+   1.0
+  ],
+  "dli": [
+   15.0,
+   25.0
+  ],
+  "ec": [
+   2.5,
+   3.5
+  ],
+  "ph": [
+   5.8,
+   6.2
+  ],
+  "water": 5.0,
+  "germ": 29.0,
+  "nursery": 60.0,
+  "to_harvest": [
+   60.0,
+   75.0
+  ],
+  "weeks": [
+   12.0,
+   16.0
+  ],
+  "density": [
+   1.8,
+   2.5
+  ],
+  "yield": [
+   6.0,
+   12.0
+  ],
+  "height": [
+   150.0,
+   220.0
+  ],
+  "difficulty": 3,
+  "tech": 3,
+  "price": [
+   1.5,
+   3.0
+  ],
+  "note": "Loves heat more than anything else here. Spider mites love aubergine more than anything else here.",
+  "sow": [
+   [
+    2.0,
+    2.8
+   ]
+  ],
+  "plant": [
+   [
+    4.5,
+    5.4
+   ]
+  ],
+  "pick": [
+   [
+    6.8,
+    10.3
+   ]
+  ],
+  "sell_per_week": 12
+ },
+ {
+  "name": "Courgette",
+  "latin": "Cucurbita pepo",
+  "group": "fruit",
+  "day": [
+   20.0,
+   26.0
+  ],
+  "night": [
+   14.0,
+   18.0
+  ],
+  "damage": 5.0,
+  "vpd": [
+   0.5,
+   1.2
+  ],
+  "dli": [
+   12.0,
+   20.0
+  ],
+  "ec": [
+   1.8,
+   2.4
+  ],
+  "ph": [
+   5.8,
+   6.2
+  ],
+  "water": 5.0,
+  "germ": 29.0,
+  "nursery": 18.0,
+  "to_harvest": [
+   35.0,
+   45.0
+  ],
+  "weeks": [
+   6.0,
+   10.0
+  ],
+  "density": [
+   1.0,
+   1.4
+  ],
+  "yield": [
+   6.0,
+   12.0
+  ],
+  "height": [
+   60.0,
+   100.0
+  ],
+  "difficulty": 2,
+  "tech": 2,
+  "price": [
+   1.0,
+   2.0
+  ],
+  "note": "An early gap filler before the field crop floods the market. Pick every day, or grow marrows.",
+  "sow": [
+   [
+    3.2,
+    4.0
+   ]
+  ],
+  "plant": [
+   [
+    4.0,
+    4.8
+   ]
+  ],
+  "pick": [
+   [
+    5.3,
+    7.5
+   ]
+  ],
+  "sell_per_week": 25
+ },
+ {
+  "name": "Melon",
+  "latin": "Cucumis melo",
+  "group": "fruit",
+  "day": [
+   24.0,
+   30.0
+  ],
+  "night": [
+   18.0,
+   20.0
+  ],
+  "damage": 12.0,
+  "vpd": [
+   0.6,
+   1.4
+  ],
+  "dli": [
+   18.0,
+   28.0
+  ],
+  "ec": [
+   2.0,
+   2.6
+  ],
+  "ph": [
+   5.8,
+   6.3
+  ],
+  "water": 5.0,
+  "germ": 30.0,
+  "nursery": 28.0,
+  "to_harvest": [
+   75.0,
+   90.0
+  ],
+  "weeks": [
+   3.0,
+   5.0
+  ],
+  "density": [
+   1.5,
+   2.0
+  ],
+  "yield": [
+   4.0,
+   7.0
+  ],
+  "height": [
+   180.0,
+   220.0
+  ],
+  "difficulty": 4,
+  "tech": 3,
+  "price": [
+   1.5,
+   3.0
+  ],
+  "note": "Trained upright with nets under the fruit. Cut the water at the end for sugar. One big harvest, one chance.",
+  "sow": [
+   [
+    3.5,
+    4.4
+   ]
+  ],
+  "plant": [
+   [
+    4.6,
+    5.4
+   ]
+  ],
+  "pick": [
+   [
+    7.4,
+    8.6
+   ]
+  ],
+  "sell_per_week": 30
+ },
+ {
+  "name": "Climbing bean",
+  "latin": "Phaseolus vulgaris",
+  "group": "fruit",
+  "day": [
+   18.0,
+   25.0
+  ],
+  "night": [
+   14.0,
+   16.0
+  ],
+  "damage": 5.0,
+  "vpd": [
+   0.4,
+   1.0
+  ],
+  "dli": [
+   12.0,
+   20.0
+  ],
+  "ec": [
+   1.8,
+   2.5
+  ],
+  "ph": [
+   5.8,
+   6.2
+  ],
+  "water": 4.0,
+  "germ": 25.0,
+  "nursery": 15.0,
+  "to_harvest": [
+   50.0,
+   60.0
+  ],
+  "weeks": [
+   6.0,
+   9.0
+  ],
+  "density": [
+   6.0,
+   9.0
+  ],
+  "yield": [
+   3.0,
+   6.0
+  ],
+  "height": [
+   200.0,
+   250.0
+  ],
+  "difficulty": 2,
+  "tech": 2,
+  "price": [
+   4.0,
+   7.0
+  ],
+  "note": "Good price early, and it leaves the soil better than it found it. Dislikes salty feed.",
+  "sow": [
+   [
+    3.3,
+    4.3
+   ]
+  ],
+  "plant": [
+   [
+    3.8,
+    4.8
+   ]
+  ],
+  "pick": [
+   [
+    5.8,
+    7.6
+   ]
+  ],
+  "sell_per_week": 10
+ },
+ {
+  "name": "Okra",
+  "latin": "Abelmoschus esculentus",
+  "group": "fruit",
+  "day": [
+   24.0,
+   32.0
+  ],
+  "night": [
+   18.0,
+   22.0
+  ],
+  "damage": 12.0,
+  "vpd": [
+   0.6,
+   1.6
+  ],
+  "dli": [
+   18.0,
+   28.0
+  ],
+  "ec": [
+   2.0,
+   2.4
+  ],
+  "ph": [
+   6.0,
+   6.5
+  ],
+  "water": 4.0,
+  "germ": 30.0,
+  "nursery": 28.0,
+  "to_harvest": [
+   55.0,
+   65.0
+  ],
+  "weeks": [
+   10.0,
+   14.0
+  ],
+  "density": [
+   3.0,
+   5.0
+  ],
+  "yield": [
+   2.0,
+   5.0
+  ],
+  "height": [
+   150.0,
+   220.0
+  ],
+  "difficulty": 3,
+  "tech": 2,
+  "price": [
+   5.0,
+   9.0
+  ],
+  "note": "For the hottest corner. Pick at finger length every second day. Wear sleeves, the hairs itch.",
+  "sow": [
+   [
+    3.8,
+    4.6
+   ]
+  ],
+  "plant": [
+   [
+    4.9,
+    5.7
+   ]
+  ],
+  "pick": [
+   [
+    7.0,
+    9.8
+   ]
+  ],
+  "sell_per_week": 3
+ },
+ {
+  "name": "Strawberry",
+  "latin": "Fragaria × ananassa",
+  "group": "fruit",
+  "day": [
+   18.0,
+   24.0
+  ],
+  "night": [
+   8.0,
+   12.0
+  ],
+  "damage": -2.0,
+  "vpd": [
+   0.4,
+   0.9
+  ],
+  "dli": [
+   12.0,
+   22.0
+  ],
+  "ec": [
+   1.2,
+   1.8
+  ],
+  "ph": [
+   5.6,
+   6.0
+  ],
+  "water": 3.0,
+  "germ": 18.0,
+  "nursery": 0.0,
+  "to_harvest": [
+   60.0,
+   90.0
+  ],
+  "weeks": [
+   5.0,
+   20.0
+  ],
+  "density": [
+   8.0,
+   12.0
+  ],
+  "yield": [
+   3.0,
+   7.0
+  ],
+  "height": [
+   20.0,
+   35.0
+  ],
+  "difficulty": 4,
+  "tech": 5,
+  "price": [
+   5.0,
+   12.0
+  ],
+  "note": "Bought as plants, not seed. Grown at waist height it's the crop that visitors photograph and buy. Wants cool nights.",
+  "sow": [],
+  "plant": [
+   [
+    7.7,
+    8.7
+   ]
+  ],
+  "pick": [
+   [
+    4.0,
+    6.0
+   ]
+  ],
+  "sell_per_week": 25
+ },
+ {
+  "name": "Lettuce",
+  "latin": "Lactuca sativa",
+  "group": "leaf",
+  "day": [
+   16.0,
+   22.0
+  ],
+  "night": [
+   8.0,
+   14.0
+  ],
+  "damage": -2.0,
+  "vpd": [
+   0.4,
+   0.9
+  ],
+  "dli": [
+   12.0,
+   17.0
+  ],
+  "ec": [
+   1.2,
+   1.8
+  ],
+  "ph": [
+   5.6,
+   6.2
+  ],
+  "water": 3.0,
+  "germ": 18.0,
+  "nursery": 20.0,
+  "to_harvest": [
+   30.0,
+   50.0
+  ],
+  "weeks": [
+   1.0,
+   2.0
+  ],
+  "density": [
+   14.0,
+   18.0
+  ],
+  "yield": [
+   3.0,
+   5.0
+  ],
+  "height": [
+   20.0,
+   30.0
+  ],
+  "difficulty": 1,
+  "tech": 4,
+  "price": [
+   2.0,
+   5.0
+  ],
+  "note": "The best first crop: quick, cheap and honest about your mistakes. Bitter and bolting above about 26 °C.",
+  "sow": [
+   [
+    1.0,
+    3.0
+   ],
+   [
+    8.0,
+    9.6
+   ]
+  ],
+  "plant": [
+   [
+    2.0,
+    4.0
+   ],
+   [
+    8.8,
+    10.4
+   ]
+  ],
+  "pick": [
+   [
+    3.8,
+    5.6
+   ],
+   [
+    10.0,
+    12.0
+   ]
+  ],
+  "sell_per_week": 20
+ },
+ {
+  "name": "Baby leaf mix",
+  "latin": "Lactuca, Brassica and others",
+  "group": "leaf",
+  "day": [
+   14.0,
+   22.0
+  ],
+  "night": [
+   5.0,
+   12.0
+  ],
+  "damage": -4.0,
+  "vpd": [
+   0.4,
+   0.9
+  ],
+  "dli": [
+   10.0,
+   17.0
+  ],
+  "ec": [
+   1.2,
+   1.8
+  ],
+  "ph": [
+   5.8,
+   6.3
+  ],
+  "water": 3.0,
+  "germ": 18.0,
+  "nursery": 0.0,
+  "to_harvest": [
+   25.0,
+   40.0
+  ],
+  "weeks": [
+   3.0,
+   6.0
+  ],
+  "density": [
+   800.0,
+   1500.0
+  ],
+  "yield": [
+   1.0,
+   1.8
+  ],
+  "height": [
+   10.0,
+   15.0
+  ],
+  "difficulty": 2,
+  "tech": 4,
+  "price": [
+   8.0,
+   15.0
+  ],
+  "note": "Sown thick, cut with a blade, washed and bagged. The price is for the washing and the bagging.",
+  "sow": [
+   [
+    1.5,
+    4.5
+   ],
+   [
+    8.4,
+    10.0
+   ]
+  ],
+  "plant": [],
+  "pick": [
+   [
+    2.9,
+    5.8
+   ],
+   [
+    9.3,
+    12.5
+   ]
+  ],
+  "sell_per_week": 8
+ },
+ {
+  "name": "Spinach",
+  "latin": "Spinacia oleracea",
+  "group": "leaf",
+  "day": [
+   12.0,
+   20.0
+  ],
+  "night": [
+   2.0,
+   10.0
+  ],
+  "damage": -9.0,
+  "vpd": [
+   0.3,
+   0.8
+  ],
+  "dli": [
+   10.0,
+   17.0
+  ],
+  "ec": [
+   1.8,
+   2.3
+  ],
+  "ph": [
+   6.0,
+   6.8
+  ],
+  "water": 2.0,
+  "germ": 18.0,
+  "nursery": 0.0,
+  "to_harvest": [
+   35.0,
+   50.0
+  ],
+  "weeks": [
+   6.0,
+   16.0
+  ],
+  "density": [
+   60.0,
+   120.0
+  ],
+  "yield": [
+   1.5,
+   3.0
+  ],
+  "height": [
+   15.0,
+   25.0
+  ],
+  "difficulty": 2,
+  "tech": 2,
+  "price": [
+   4.0,
+   8.0
+  ],
+  "note": "The crop that makes an unheated winter tunnel worth owning. Sweeter after frost.",
+  "sow": [
+   [
+    1.5,
+    3.0
+   ],
+   [
+    8.8,
+    10.0
+   ]
+  ],
+  "plant": [],
+  "pick": [
+   [
+    1.0,
+    5.2
+   ],
+   [
+    10.5,
+    13.0
+   ]
+  ],
+  "sell_per_week": 10
+ },
+ {
+  "name": "Rocket",
+  "latin": "Eruca vesicaria",
+  "group": "leaf",
+  "day": [
+   14.0,
+   20.0
+  ],
+  "night": [
+   4.0,
+   12.0
+  ],
+  "damage": -5.0,
+  "vpd": [
+   0.3,
+   0.9
+  ],
+  "dli": [
+   10.0,
+   15.0
+  ],
+  "ec": [
+   1.4,
+   2.0
+  ],
+  "ph": [
+   6.0,
+   6.8
+  ],
+  "water": 2.0,
+  "germ": 18.0,
+  "nursery": 0.0,
+  "to_harvest": [
+   25.0,
+   40.0
+  ],
+  "weeks": [
+   4.0,
+   8.0
+  ],
+  "density": [
+   200.0,
+   400.0
+  ],
+  "yield": [
+   1.0,
+   2.0
+  ],
+  "height": [
+   15.0,
+   25.0
+  ],
+  "difficulty": 1,
+  "tech": 2,
+  "price": [
+   8.0,
+   14.0
+  ],
+  "note": "Nearly a weed. Flea beetles are the only real enemy, and a net solves them.",
+  "sow": [
+   [
+    1.5,
+    4.0
+   ],
+   [
+    8.5,
+    10.2
+   ]
+  ],
+  "plant": [],
+  "pick": [
+   [
+    3.0,
+    5.4
+   ],
+   [
+    9.6,
+    12.8
+   ]
+  ],
+  "sell_per_week": 5
+ },
+ {
+  "name": "Lamb's lettuce",
+  "latin": "Valerianella locusta",
+  "group": "leaf",
+  "day": [
+   10.0,
+   16.0
+  ],
+  "night": [
+   0.0,
+   8.0
+  ],
+  "damage": -12.0,
+  "vpd": [
+   0.3,
+   0.8
+  ],
+  "dli": [
+   8.0,
+   12.0
+  ],
+  "ec": [
+   1.2,
+   1.8
+  ],
+  "ph": [
+   6.0,
+   6.8
+  ],
+  "water": 1.5,
+  "germ": 16.0,
+  "nursery": 0.0,
+  "to_harvest": [
+   60.0,
+   90.0
+  ],
+  "weeks": [
+   3.0,
+   6.0
+  ],
+  "density": [
+   250.0,
+   400.0
+  ],
+  "yield": [
+   0.8,
+   1.5
+  ],
+  "height": [
+   8.0,
+   12.0
+  ],
+  "difficulty": 2,
+  "tech": 1,
+  "price": [
+   8.0,
+   16.0
+  ],
+  "note": "Grows when nothing else does. Won't germinate in warm soil, so wait for September.",
+  "sow": [
+   [
+    9.0,
+    10.4
+   ]
+  ],
+  "plant": [],
+  "pick": [
+   [
+    1.0,
+    4.2
+   ],
+   [
+    11.6,
+    13.0
+   ]
+  ],
+  "sell_per_week": 4
+ },
+ {
+  "name": "Pak choi",
+  "latin": "Brassica rapa subsp. chinensis",
+  "group": "leaf",
+  "day": [
+   15.0,
+   22.0
+  ],
+  "night": [
+   8.0,
+   14.0
+  ],
+  "damage": -3.0,
+  "vpd": [
+   0.4,
+   0.9
+  ],
+  "dli": [
+   12.0,
+   17.0
+  ],
+  "ec": [
+   1.5,
+   2.0
+  ],
+  "ph": [
+   6.0,
+   6.8
+  ],
+  "water": 3.0,
+  "germ": 22.0,
+  "nursery": 20.0,
+  "to_harvest": [
+   25.0,
+   40.0
+  ],
+  "weeks": [
+   1.0,
+   3.0
+  ],
+  "density": [
+   16.0,
+   25.0
+  ],
+  "yield": [
+   4.0,
+   7.0
+  ],
+  "height": [
+   15.0,
+   30.0
+  ],
+  "difficulty": 1,
+  "tech": 3,
+  "price": [
+   3.0,
+   6.0
+  ],
+  "note": "Ready in a month from planting. A cold week when young makes it flower.",
+  "sow": [
+   [
+    1.5,
+    3.5
+   ],
+   [
+    8.0,
+    9.4
+   ]
+  ],
+  "plant": [
+   [
+    2.4,
+    4.2
+   ],
+   [
+    8.7,
+    10.1
+   ]
+  ],
+  "pick": [
+   [
+    3.6,
+    5.4
+   ],
+   [
+    9.8,
+    12.0
+   ]
+  ],
+  "sell_per_week": 6
+ },
+ {
+  "name": "Kale",
+  "latin": "Brassica oleracea (Acephala)",
+  "group": "leaf",
+  "day": [
+   12.0,
+   20.0
+  ],
+  "night": [
+   0.0,
+   12.0
+  ],
+  "damage": -10.0,
+  "vpd": [
+   0.4,
+   1.0
+  ],
+  "dli": [
+   12.0,
+   17.0
+  ],
+  "ec": [
+   1.8,
+   2.5
+  ],
+  "ph": [
+   6.0,
+   6.8
+  ],
+  "water": 3.0,
+  "germ": 22.0,
+  "nursery": 30.0,
+  "to_harvest": [
+   50.0,
+   65.0
+  ],
+  "weeks": [
+   12.0,
+   20.0
+  ],
+  "density": [
+   4.0,
+   6.0
+  ],
+  "yield": [
+   4.0,
+   8.0
+  ],
+  "height": [
+   50.0,
+   90.0
+  ],
+  "difficulty": 1,
+  "tech": 1,
+  "price": [
+   3.0,
+   6.0
+  ],
+  "note": "Outdoors it's hardy anyway. Under cover you get clean tender leaves in January.",
+  "sow": [
+   [
+    7.0,
+    8.6
+   ]
+  ],
+  "plant": [
+   [
+    8.0,
+    9.4
+   ]
+  ],
+  "pick": [
+   [
+    1.0,
+    4.6
+   ],
+   [
+    10.0,
+    13.0
+   ]
+  ],
+  "sell_per_week": 6
+ },
+ {
+  "name": "Swiss chard",
+  "latin": "Beta vulgaris subsp. vulgaris",
+  "group": "leaf",
+  "day": [
+   15.0,
+   24.0
+  ],
+  "night": [
+   6.0,
+   14.0
+  ],
+  "damage": -4.0,
+  "vpd": [
+   0.4,
+   1.1
+  ],
+  "dli": [
+   12.0,
+   17.0
+  ],
+  "ec": [
+   1.8,
+   2.3
+  ],
+  "ph": [
+   6.0,
+   6.8
+  ],
+  "water": 3.0,
+  "germ": 24.0,
+  "nursery": 25.0,
+  "to_harvest": [
+   40.0,
+   55.0
+  ],
+  "weeks": [
+   12.0,
+   24.0
+  ],
+  "density": [
+   8.0,
+   12.0
+  ],
+  "yield": [
+   5.0,
+   9.0
+  ],
+  "height": [
+   35.0,
+   55.0
+  ],
+  "difficulty": 1,
+  "tech": 1,
+  "price": [
+   2.0,
+   5.0
+  ],
+  "note": "Cut and come again for half a year. Coloured stems sell bunches.",
+  "sow": [
+   [
+    1.5,
+    3.3
+   ],
+   [
+    7.4,
+    8.6
+   ]
+  ],
+  "plant": [
+   [
+    2.5,
+    4.2
+   ],
+   [
+    8.4,
+    9.6
+   ]
+  ],
+  "pick": [
+   [
+    4.0,
+    6.9
+   ],
+   [
+    9.8,
+    12.6
+   ]
+  ],
+  "sell_per_week": 8
+ },
+ {
+  "name": "Spring onion",
+  "latin": "Allium fistulosum, A. cepa",
+  "group": "leaf",
+  "day": [
+   14.0,
+   22.0
+  ],
+  "night": [
+   4.0,
+   14.0
+  ],
+  "damage": -8.0,
+  "vpd": [
+   0.4,
+   1.0
+  ],
+  "dli": [
+   10.0,
+   16.0
+  ],
+  "ec": [
+   1.4,
+   1.8
+  ],
+  "ph": [
+   6.0,
+   6.8
+  ],
+  "water": 2.5,
+  "germ": 20.0,
+  "nursery": 35.0,
+  "to_harvest": [
+   50.0,
+   70.0
+  ],
+  "weeks": [
+   2.0,
+   3.0
+  ],
+  "density": [
+   100.0,
+   200.0
+  ],
+  "yield": [
+   3.0,
+   5.0
+  ],
+  "height": [
+   30.0,
+   45.0
+  ],
+  "difficulty": 1,
+  "tech": 1,
+  "price": [
+   3.0,
+   6.0
+  ],
+  "note": "Fills edges and gaps. Sow in clumps of eight and pull the clump as a bunch.",
+  "sow": [
+   [
+    1.0,
+    3.4
+   ],
+   [
+    8.0,
+    9.4
+   ]
+  ],
+  "plant": [
+   [
+    2.2,
+    4.4
+   ]
+  ],
+  "pick": [
+   [
+    3.8,
+    6.2
+   ],
+   [
+    11.0,
+    12.5
+   ]
+  ],
+  "sell_per_week": 8
+ },
+ {
+  "name": "Radish",
+  "latin": "Raphanus sativus",
+  "group": "leaf",
+  "day": [
+   14.0,
+   20.0
+  ],
+  "night": [
+   5.0,
+   12.0
+  ],
+  "damage": -3.0,
+  "vpd": [
+   0.4,
+   0.9
+  ],
+  "dli": [
+   10.0,
+   15.0
+  ],
+  "ec": [
+   1.4,
+   2.0
+  ],
+  "ph": [
+   6.0,
+   6.8
+  ],
+  "water": 3.0,
+  "germ": 22.0,
+  "nursery": 0.0,
+  "to_harvest": [
+   22.0,
+   35.0
+  ],
+  "weeks": [
+   1.0,
+   2.0
+  ],
+  "density": [
+   200.0,
+   300.0
+  ],
+  "yield": [
+   2.0,
+   3.5
+  ],
+  "height": [
+   10.0,
+   15.0
+  ],
+  "difficulty": 1,
+  "tech": 1,
+  "price": [
+   2.0,
+   5.0
+  ],
+  "note": "From seed to plate in under a month. The perfect test crop for a new sensor.",
+  "sow": [
+   [
+    1.8,
+    4.2
+   ],
+   [
+    8.8,
+    10.2
+   ]
+  ],
+  "plant": [],
+  "pick": [
+   [
+    2.9,
+    5.2
+   ],
+   [
+    9.6,
+    12.0
+   ]
+  ],
+  "sell_per_week": 8
+ },
+ {
+  "name": "Basil",
+  "latin": "Ocimum basilicum",
+  "group": "herb",
+  "day": [
+   21.0,
+   28.0
+  ],
+  "night": [
+   17.0,
+   20.0
+  ],
+  "damage": 10.0,
+  "vpd": [
+   0.5,
+   1.2
+  ],
+  "dli": [
+   12.0,
+   20.0
+  ],
+  "ec": [
+   1.0,
+   1.6
+  ],
+  "ph": [
+   5.5,
+   6.0
+  ],
+  "water": 3.0,
+  "germ": 25.0,
+  "nursery": 21.0,
+  "to_harvest": [
+   21.0,
+   30.0
+  ],
+  "weeks": [
+   6.0,
+   12.0
+  ],
+  "density": [
+   25.0,
+   50.0
+  ],
+  "yield": [
+   3.0,
+   6.0
+  ],
+  "height": [
+   25.0,
+   45.0
+  ],
+  "difficulty": 2,
+  "tech": 4,
+  "price": [
+   10.0,
+   25.0
+  ],
+  "note": "Black spots below 10 °C, even in your fridge. Everybody wants it, nobody stores it.",
+  "sow": [
+   [
+    3.3,
+    6.5
+   ]
+  ],
+  "plant": [
+   [
+    4.4,
+    7.4
+   ]
+  ],
+  "pick": [
+   [
+    5.3,
+    9.7
+   ]
+  ],
+  "sell_per_week": 1.5
+ },
+ {
+  "name": "Parsley",
+  "latin": "Petroselinum crispum",
+  "group": "herb",
+  "day": [
+   15.0,
+   22.0
+  ],
+  "night": [
+   7.0,
+   14.0
+  ],
+  "damage": -8.0,
+  "vpd": [
+   0.4,
+   1.0
+  ],
+  "dli": [
+   12.0,
+   17.0
+  ],
+  "ec": [
+   1.8,
+   2.2
+  ],
+  "ph": [
+   5.8,
+   6.5
+  ],
+  "water": 3.0,
+  "germ": 22.0,
+  "nursery": 45.0,
+  "to_harvest": [
+   35.0,
+   50.0
+  ],
+  "weeks": [
+   15.0,
+   30.0
+  ],
+  "density": [
+   12.0,
+   25.0
+  ],
+  "yield": [
+   3.0,
+   6.0
+  ],
+  "height": [
+   25.0,
+   40.0
+  ],
+  "difficulty": 2,
+  "tech": 2,
+  "price": [
+   6.0,
+   15.0
+  ],
+  "note": "Takes three weeks to germinate and then never stops. Sow twice a year.",
+  "sow": [
+   [
+    1.0,
+    3.0
+   ],
+   [
+    6.4,
+    7.8
+   ]
+  ],
+  "plant": [
+   [
+    2.8,
+    4.5
+   ],
+   [
+    8.0,
+    9.4
+   ]
+  ],
+  "pick": [
+   [
+    4.6,
+    7.4
+   ],
+   [
+    9.6,
+    12.9
+   ]
+  ],
+  "sell_per_week": 1
+ },
+ {
+  "name": "Coriander",
+  "latin": "Coriandrum sativum",
+  "group": "herb",
+  "day": [
+   14.0,
+   22.0
+  ],
+  "night": [
+   6.0,
+   12.0
+  ],
+  "damage": -5.0,
+  "vpd": [
+   0.4,
+   1.0
+  ],
+  "dli": [
+   12.0,
+   17.0
+  ],
+  "ec": [
+   1.2,
+   1.8
+  ],
+  "ph": [
+   6.0,
+   6.6
+  ],
+  "water": 3.0,
+  "germ": 20.0,
+  "nursery": 0.0,
+  "to_harvest": [
+   35.0,
+   50.0
+  ],
+  "weeks": [
+   2.0,
+   3.0
+  ],
+  "density": [
+   100.0,
+   200.0
+  ],
+  "yield": [
+   1.5,
+   3.0
+  ],
+  "height": [
+   20.0,
+   35.0
+  ],
+  "difficulty": 2,
+  "tech": 2,
+  "price": [
+   8.0,
+   18.0
+  ],
+  "note": "Bolts at the first hint of summer. Many small sowings, no regrets.",
+  "sow": [
+   [
+    1.6,
+    4.4
+   ],
+   [
+    8.3,
+    9.8
+   ]
+  ],
+  "plant": [],
+  "pick": [
+   [
+    3.3,
+    6.0
+   ],
+   [
+    9.7,
+    12.0
+   ]
+  ],
+  "sell_per_week": 0.6
+ },
+ {
+  "name": "Mint",
+  "latin": "Mentha spp.",
+  "group": "herb",
+  "day": [
+   16.0,
+   24.0
+  ],
+  "night": [
+   8.0,
+   14.0
+  ],
+  "damage": -15.0,
+  "vpd": [
+   0.4,
+   1.0
+  ],
+  "dli": [
+   12.0,
+   17.0
+  ],
+  "ec": [
+   1.8,
+   2.4
+  ],
+  "ph": [
+   5.8,
+   6.5
+  ],
+  "water": 4.0,
+  "germ": 20.0,
+  "nursery": 30.0,
+  "to_harvest": [
+   40.0,
+   55.0
+  ],
+  "weeks": [
+   20.0,
+   30.0
+  ],
+  "density": [
+   6.0,
+   10.0
+  ],
+  "yield": [
+   3.0,
+   6.0
+  ],
+  "height": [
+   30.0,
+   60.0
+  ],
+  "difficulty": 1,
+  "tech": 2,
+  "price": [
+   8.0,
+   18.0
+  ],
+  "note": "Plant it in a trough with walls. In open soil it will own the greenhouse. Grow from cuttings, not seed.",
+  "sow": [],
+  "plant": [
+   [
+    3.0,
+    5.0
+   ]
+  ],
+  "pick": [
+   [
+    4.4,
+    10.8
+   ]
+  ],
+  "sell_per_week": 0.4
+ },
+ {
+  "name": "Chives",
+  "latin": "Allium schoenoprasum",
+  "group": "herb",
+  "day": [
+   15.0,
+   22.0
+  ],
+  "night": [
+   5.0,
+   12.0
+  ],
+  "damage": -15.0,
+  "vpd": [
+   0.4,
+   1.0
+  ],
+  "dli": [
+   12.0,
+   17.0
+  ],
+  "ec": [
+   1.6,
+   2.2
+  ],
+  "ph": [
+   6.0,
+   6.6
+  ],
+  "water": 3.0,
+  "germ": 20.0,
+  "nursery": 50.0,
+  "to_harvest": [
+   40.0,
+   60.0
+  ],
+  "weeks": [
+   25.0,
+   35.0
+  ],
+  "density": [
+   20.0,
+   30.0
+  ],
+  "yield": [
+   2.0,
+   4.0
+  ],
+  "height": [
+   20.0,
+   30.0
+  ],
+  "difficulty": 1,
+  "tech": 2,
+  "price": [
+   10.0,
+   20.0
+  ],
+  "note": "Five cuts a year from one planting, for four years. Flowers sell too.",
+  "sow": [
+   [
+    1.5,
+    3.4
+   ]
+  ],
+  "plant": [
+   [
+    3.2,
+    5.0
+   ]
+  ],
+  "pick": [
+   [
+    3.2,
+    11.0
+   ]
+  ],
+  "sell_per_week": 0.3
+ },
+ {
+  "name": "Microgreens",
+  "latin": "radish, pea, sunflower, brassica",
+  "group": "special",
+  "day": [
+   18.0,
+   22.0
+  ],
+  "night": [
+   16.0,
+   20.0
+  ],
+  "damage": 5.0,
+  "vpd": [
+   0.5,
+   1.0
+  ],
+  "dli": [
+   6.0,
+   12.0
+  ],
+  "ec": [
+   0.0,
+   1.0
+  ],
+  "ph": [
+   5.5,
+   6.2
+  ],
+  "water": 2.0,
+  "germ": 21.0,
+  "nursery": 0.0,
+  "to_harvest": [
+   7.0,
+   14.0
+  ],
+  "weeks": [
+   1.0,
+   1.0
+  ],
+  "density": [
+   5000.0,
+   20000.0
+  ],
+  "yield": [
+   1.0,
+   2.5
+  ],
+  "height": [
+   5.0,
+   10.0
+  ],
+  "difficulty": 2,
+  "tech": 5,
+  "price": [
+   20.0,
+   50.0
+  ],
+  "note": "Trays on racks, sold alive or cut. Small space, fast cash, strict hygiene, and customers you must find first.",
+  "sow": [
+   [
+    1.0,
+    13.0
+   ]
+  ],
+  "plant": [],
+  "pick": [
+   [
+    1.0,
+    13.0
+   ]
+  ],
+  "sell_per_week": 3
+ },
+ {
+  "name": "Ginger",
+  "latin": "Zingiber officinale",
+  "group": "special",
+  "day": [
+   24.0,
+   30.0
+  ],
+  "night": [
+   18.0,
+   22.0
+  ],
+  "damage": 12.0,
+  "vpd": [
+   0.4,
+   1.0
+  ],
+  "dli": [
+   12.0,
+   20.0
+  ],
+  "ec": [
+   1.5,
+   2.2
+  ],
+  "ph": [
+   5.8,
+   6.4
+  ],
+  "water": 4.0,
+  "germ": 28.0,
+  "nursery": 45.0,
+  "to_harvest": [
+   150.0,
+   190.0
+  ],
+  "weeks": [
+   2.0,
+   6.0
+  ],
+  "density": [
+   4.0,
+   6.0
+  ],
+  "yield": [
+   3.0,
+   6.0
+  ],
+  "height": [
+   80.0,
+   120.0
+  ],
+  "difficulty": 3,
+  "tech": 3,
+  "price": [
+   10.0,
+   20.0
+  ],
+  "note": "Sold young, pink and fresh, which shops can't get. Needs warm soil for half a year.",
+  "sow": [
+   [
+    2.8,
+    3.8
+   ]
+  ],
+  "plant": [
+   [
+    4.8,
+    5.6
+   ]
+  ],
+  "pick": [
+   [
+    9.2,
+    11.0
+   ]
+  ],
+  "sell_per_week": 3
+ },
+ {
+  "name": "Vegetable seedlings",
+  "latin": "for gardeners",
+  "group": "special",
+  "day": [
+   18.0,
+   22.0
+  ],
+  "night": [
+   14.0,
+   17.0
+  ],
+  "damage": 5.0,
+  "vpd": [
+   0.5,
+   0.9
+  ],
+  "dli": [
+   10.0,
+   15.0
+  ],
+  "ec": [
+   0.8,
+   1.6
+  ],
+  "ph": [
+   5.6,
+   6.2
+  ],
+  "water": 2.0,
+  "germ": 25.0,
+  "nursery": 40.0,
+  "to_harvest": [
+   0.0,
+   7.0
+  ],
+  "weeks": [
+   3.0,
+   6.0
+  ],
+  "density": [
+   150.0,
+   400.0
+  ],
+  "yield": [
+   0.0,
+   0.0
+  ],
+  "height": [
+   10.0,
+   20.0
+  ],
+  "difficulty": 3,
+  "tech": 5,
+  "price": [
+   0.0,
+   0.0
+  ],
+  "note": "Sold by the piece for a few weeks in spring. For many small growers this is the most profitable month of the year.",
+  "sow": [
+   [
+    1.8,
+    4.3
+   ]
+  ],
+  "plant": [],
+  "pick": [
+   [
+    3.6,
+    5.5
+   ]
+  ],
+  "sell_per_week": 0
+ },
+ {
+  "name": "Lisianthus",
+  "latin": "Eustoma grandiflorum",
+  "group": "flower",
+  "day": [
+   20.0,
+   26.0
+  ],
+  "night": [
+   15.0,
+   18.0
+  ],
+  "damage": 3.0,
+  "vpd": [
+   0.4,
+   1.0
+  ],
+  "dli": [
+   15.0,
+   25.0
+  ],
+  "ec": [
+   1.5,
+   2.2
+  ],
+  "ph": [
+   6.3,
+   6.8
+  ],
+  "water": 3.0,
+  "germ": 22.0,
+  "nursery": 0.0,
+  "to_harvest": [
+   90.0,
+   110.0
+  ],
+  "weeks": [
+   2.0,
+   4.0
+  ],
+  "density": [
+   64.0,
+   96.0
+  ],
+  "yield": [
+   0.0,
+   0.0
+  ],
+  "height": [
+   70.0,
+   100.0
+  ],
+  "difficulty": 4,
+  "tech": 4,
+  "price": [
+   0.0,
+   0.0
+  ],
+  "note": "Buy plugs, since the seedlings take three months. The price of a rose without the thorns.",
+  "sow": [],
+  "plant": [
+   [
+    3.0,
+    4.8
+   ]
+  ],
+  "pick": [
+   [
+    6.5,
+    8.7
+   ]
+  ],
+  "sell_per_week": 0
+ },
+ {
+  "name": "Ranunculus",
+  "latin": "Ranunculus asiaticus",
+  "group": "flower",
+  "day": [
+   12.0,
+   18.0
+  ],
+  "night": [
+   4.0,
+   8.0
+  ],
+  "damage": -4.0,
+  "vpd": [
+   0.3,
+   0.7
+  ],
+  "dli": [
+   12.0,
+   20.0
+  ],
+  "ec": [
+   1.2,
+   1.8
+  ],
+  "ph": [
+   6.0,
+   6.5
+  ],
+  "water": 2.5,
+  "germ": 12.0,
+  "nursery": 0.0,
+  "to_harvest": [
+   90.0,
+   120.0
+  ],
+  "weeks": [
+   6.0,
+   10.0
+  ],
+  "density": [
+   12.0,
+   20.0
+  ],
+  "yield": [
+   0.0,
+   0.0
+  ],
+  "height": [
+   30.0,
+   50.0
+  ],
+  "difficulty": 3,
+  "tech": 3,
+  "price": [
+   0.0,
+   0.0
+  ],
+  "note": "Planted in autumn, flowers in March when nobody else has any. Hates warmth.",
+  "sow": [],
+  "plant": [
+   [
+    9.7,
+    11.4
+   ]
+  ],
+  "pick": [
+   [
+    2.5,
+    5.3
+   ]
+  ],
+  "sell_per_week": 0
+ },
+ {
+  "name": "Snapdragon",
+  "latin": "Antirrhinum majus",
+  "group": "flower",
+  "day": [
+   14.0,
+   22.0
+  ],
+  "night": [
+   8.0,
+   12.0
+  ],
+  "damage": -4.0,
+  "vpd": [
+   0.4,
+   0.9
+  ],
+  "dli": [
+   12.0,
+   20.0
+  ],
+  "ec": [
+   1.5,
+   2.0
+  ],
+  "ph": [
+   5.8,
+   6.3
+  ],
+  "water": 3.0,
+  "germ": 20.0,
+  "nursery": 40.0,
+  "to_harvest": [
+   70.0,
+   100.0
+  ],
+  "weeks": [
+   3.0,
+   5.0
+  ],
+  "density": [
+   40.0,
+   80.0
+  ],
+  "yield": [
+   0.0,
+   0.0
+  ],
+  "height": [
+   80.0,
+   120.0
+  ],
+  "difficulty": 2,
+  "tech": 2,
+  "price": [
+   0.0,
+   0.0
+  ],
+  "note": "Cheap to start, forgiving, long season. A good first cut flower.",
+  "sow": [
+   [
+    1.0,
+    2.4
+   ],
+   [
+    7.4,
+    8.4
+   ]
+  ],
+  "plant": [
+   [
+    2.4,
+    3.8
+   ],
+   [
+    8.7,
+    9.9
+   ]
+  ],
+  "pick": [
+   [
+    4.8,
+    6.8
+   ],
+   [
+    3.6,
+    4.8
+   ]
+  ],
+  "sell_per_week": 0
+ }
+]

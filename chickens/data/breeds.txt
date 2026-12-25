@@ -1,0 +1,21 @@
+# name | egg colour | laying 1-4 | weight lb from-to (0 = not given) | cold hardy y/n/? | calm 1-4 | broody 0-4 | note
+# laying: 2 fair, 3 good, 4 excellent. calm: 1 flighty, 4 calm and easily handled. broody: 0 never, 4 often.
+# From the breed charts of Michigan State and Mississippi State Extension (see the notes of Chapter 6).
+Ameraucana|blue|3|4|5|y|4|2|Calm, in a run or loose
+Australorp|brown|3|6.5|8.5|y|4|2|Calm, easily handled
+Barnevelder|dark brown|4|0|0|?|4|2|Calm, fine in a run
+Brahma|brown|3|9.5|12|y|4|3|Gentle giant. Poor in heat
+Delaware|brown|4|6.5|8.5|y|4|3|Calm and friendly
+Dominique|brown|3|5|7|y|3|3|A little flighty
+Jersey Giant|brown|4|10|13|y|4|2|Gentle, and eats a lot
+Leghorn|white|4|4.5|6|n|1|0|Flighty, noisy, shy
+Marans|dark brown|4|0|0|n|2|3|Varies from bird to bird
+New Hampshire|light brown|4|6.5|8.5|y|3|2|Calm, can be pushy
+Orpington|brown|4|8|10|y|4|4|Docile, can be bullied
+Plymouth Rock|brown|4|7.5|9.5|y|4|3|Calm, easily handled
+Polish|white|4|4.5|6|?|1|1|Nervous. Crest hides the hawk
+Rhode Island Red|brown|4|6.5|8.5|y|3|0|Docile. Cockerels less so
+Sex-link hybrid|brown|4|0|0|?|3|0|300 eggs a year and more
+Sussex|light brown|3|7|9|y|4|3|Gentle, active, curious
+Welsummer|dark brown|4|0|0|y|3|2|Lively, not flighty
+Wyandotte|brown|4|6.5|8.5|y|4|2|Calm. Poor in heat

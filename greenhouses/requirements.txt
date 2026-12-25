@@ -1,0 +1,7 @@
+numpy
+opencv-python
+scikit-learn
+pillow
+paho-mqtt>=2
+anthropic
+pydantic

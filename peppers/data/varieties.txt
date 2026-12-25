@@ -1,0 +1,307 @@
+# name|species|shu_low|shu_high|days|height_cm|pod_cm|pod_width_cm|shape|colours|origin|shops|notes      (~ = an estimate, not from a seed catalogue)
+@Bells and other blocky sweet peppers|The default pepper. Thick walls, no heat, and a plant that wants steady water. Pick them green if you must, but a coloured one is sweeter and needs two to four more weeks.
+California Wonder|a|0|0|75|60|11|10|bell|g>r|United States|BC SS|The bell that other bells are measured against. Thick walls and a mild, clean taste. Good for a first try at stuffing.
+Golden California Wonder|a|0|0|75|60|10|10|bell|g>y|United States|SA|The same plant with fruit that ripens to gold. A little sweeter than the red one.
+Yolo Wonder|a|0|0|~75|60|10|9|bell|g>r|United States|GI|Dense leaves shade the fruit, so it suffers less sunburn in hot gardens.
+King of the North|a|0|0|70|60|10|8|bell|g>r|North America|FE BC PS|Bred for short, cool summers. The bell to try first north of the Alps.
+Lady Bell|a|0|0|68|60|10|9|bell|g>r|United States|FE|Early and dependable, with fruit that turns red in good time.
+Golden Star|a|0|0|72|60|10|9|bell|g>y|United States|FE|An early yellow bell. Plants carry several fruits at once, so stake them.
+Flavorburst|a|0|0|75|65|11|9|bell|l>y|United States|FE|Starts lime green and ends golden. Sweet at both stages.
+Peacework|a|0|0|65|55|9|8|bell|g>r|New York, USA|FE|One of the quickest open-pollinated bells to turn red. You can save the seed.
+Orange Bell|a|0|0|~85|65|10|9|bell|g>o|United States|BC|Slow, thick and very sweet. Give it your warmest spot.
+Canary Bell|a|0|0|~75|60|9|8|bell|g>y|United States|BC|Bright yellow and mild. Good raw.
+Purple Beauty|a|0|0|74|55|9|8|bell|p>r|United States|FE BC|Purple when unripe, red in the end. The purple is only in the skin and fades in the pan.
+Chocolate Beauty|a|0|0|~75|65|11|8|bell|g>b|United States|BC|Brown skin over brick-red flesh. One of the sweetest bells.
+Albino Bull Nose|a|0|0|~75|45|9|8|bell|w>r|United States|BC|Cream-white fruit on a short plant that suits a pot.
+Bull Nose|a|0|100|~75|60|9|8|bell|g>r|India, by way of early American gardens|BC SS|An old kitchen-garden bell. The ribs can have a slight bite.
+Quadrato d’Asti Rosso|a|0|0|85|65|12|11|bell|g>r|Piedmont, Italy|GI RE|A big, square Italian with walls thick enough for roasting.
+Quadrato d’Asti Giallo|a|0|0|85|65|12|11|bell|g>y|Piedmont, Italy|RE|The yellow twin. Roast one of each and serve them together.
+Ozark Giant|a|0|0|~80|65|14|9|bell|g>r|Ozarks, USA|BC|Long, heavy bells. Needs a stake and regular feeding.
+Mini Bell Mix|a|0|0|~75|50|4|4|bell|g>r,o,b|United States|BC|Bite-sized bells on small plants. A good balcony choice.
+Mexibell|a|100|500|70|65|10|8|bell|g>r|United States|RE|Looks like a bell and has a faint chilli warmth in the ribs. A fair trick to play on guests.
+Šorokšari|a|0|0|~70|50|9|7|bell|w>r|Hungary|SS|The classic pale *babura* for stuffing. Pick it creamy yellow, before it turns red.
+@Pimentos and cheese peppers|Flattened or heart-shaped, with the thickest and sweetest walls of all. If you like eating peppers raw, start here.
+Lipstick|a|0|0|73|50|10|5|heart|g>r|United States|BC RE|Early, glossy and very sweet. One of the safest sweet peppers for a cool garden.
+Sheepnose Pimento|a|0|0|70|60|7|9|flat|g>r|Ohio, USA|RE|Shaped like a squashed tomato. Keeps for weeks in the fridge.
+Ashe County Pimento|a|0|0|~75|60|7|10|flat|g>r|Blue Ridge, USA|BC|A mountain heirloom that ripens where summers are short.
+Tennessee Cheese|a|0|0|82|60|6|7|flat|g>r|Tennessee, USA|RE|Small and wedge-ribbed, like a wheel of cheese. Fill it with one.
+Klári Baby Cheese|a|0|0|65|50|4|7|flat|w>r|Hungary|FE|White at first, then red. Made for pickling whole and stuffing.
+Yellow Monster|a|0|0|70|75|18|8|horn|g>y|United States|RE BC|Fruit as long as your hand. Impressive, and good fried.
+Piquillo de Lodosa|a|0|500|75|60|8|4|heart|g>r|Navarre, Spain|RE|Small, pointed and made to be roasted, peeled and filled. The Spanish tin on the shelf, grown at home.
+Paradicsom Alakú|a|0|0|~80|55|5|9|flat|g>y|Hungary|BC|A yellow, tomato-shaped pepper with very thick flesh.
+@Long sweet peppers and fryers|Thinner walls than a bell, so they ripen sooner and cook faster. For most gardens these are the better deal.
+Jimmy Nardello|a|0|0|76|60|22|2.5|thin|g>r|Basilicata, Italy|BC FE RE SS|Travelled from Ruoti to Connecticut with the Nardello family in 1887. Thin skin, deep flavour. Fry it whole.
+Corno di Toro Rosso|a|0|0|72|80|20|5|horn|g>r|Italy|GI RE SS|The bull’s horn. Easy, heavy-cropping, and good raw, fried or roasted.
+Carmen|a|0|0|70|75|15|6|horn|g>r|Bred in the United States|FE RE|A hybrid bull’s horn that ripens early. Forgiving in a bad summer.
+Marconi Red|a|0|0|72|75|20|7|horn|g>r|Italy|RE|Three-lobed, long and mild. A grilling pepper.
+Marconi Golden|a|0|0|75|75|18|6|horn|g>y|Italy|RE|As above, in yellow.
+Giant Marconi|a|0|0|72|90|20|7|horn|g>r|Bred from Italian types|RE|A strong hybrid with smoky-sweet fruit. One of the easiest large peppers.
+Giant Aconcagua|a|0|0|70|90|25|7|horn|l>r|Argentina|RE BC|Very long, pale green fruit for frying. Tall plants need a stake.
+Cubanelle|a|0|1000|65|65|14|6|horn|l>r|Italy and the Caribbean|FE RE BC|The frying pepper of Puerto Rican and Italian-American kitchens. Use it pale green.
+Sweet Banana|a|0|500|65|55|15|4|cone|l>r|Hungary, by way of the United States|FE RE BC|Mild yellow rings for pizza and sandwiches. Crops early and heavily.
+Doux d’Espagne|a|0|0|75|75|18|7|cone|g>r|Paris markets, of Spanish origin|BC RE|Also called Spanish Mammoth. A big old market pepper.
+Melrose|a|0|0|65|70|10|4|cone|g>r|Calabria, Italy, by way of Chicago|BC RE|Early to turn red, with a strong sweet taste in the pan.
+Çorbacı|a|0|0|75|75|24|2|thin|g>r|Turkey|BC RE|Long, twisted and thin. Fry it in olive oil until it collapses.
+Dulce Italiano|a|0|0|75|75|18|5|horn|g>r|Italy|RE|An open-pollinated bull’s horn type with plenty of fruit.
+Violet Sparkle|a|0|0|~75|60|9|5|cone|p>r|Russia|BC|Purple with pale streaks, then red. Crisp and juicy.
+Sweet Chocolate|a|0|0|~70|60|11|5|cone|g>b|New Hampshire, USA|BC|A brown sweet pepper bred for cool nights.
+Etiuda|a|0|0|80|60|10|8|bell|g>o|Poland|BC AD|Huge orange fruit from a cool-summer breeding programme.
+Lesya|a|0|0|80|75|12|8|heart|g>r|Ukraine|BC AD RE|Many growers’ candidate for the sweetest pepper of all. Thick, heart-shaped, and worth the wait.
+Antohi Romanian|a|0|0|78|60|10|5|cone|w>r|Romania|RE|Pale yellow, then red. Brought to America by a Romanian acrobat.
+Fehérözön|a|0|0|85|45|11|7|cone|w>o|Hungary|FE RE|A short plant loaded with cream-coloured fruit. The name means white flood.
+Txorixero|a|0|500|~80|75|13|4|cone|g>r|Basque Country|BC|Dried on strings, soaked, and scraped for its pulp. The base of Biscay sauce.
+Golden Treasure|a|0|0|80|75|20|5|horn|g>y|Italy|RE|Long yellow fryer with tender skin.
+@Peppers of the Balkans|The kitchen peppers of Serbia and its neighbours. Many travel badly in shops, which is a good reason to grow them. *Kapija* types are flat and thick, *roga* types are long horns, *babura* types are blocky.
+Kurtovska Kapija|a|0|0|~85|65|15|7|heart|g>r|Serbia and North Macedonia|SS AG|The standard pepper for ajvar. Flat, thick and red right through, and it peels well after roasting.
+Slonovo Uvo|a|0|0|~85|70|18|9|heart|g>r|Serbia|SS SV|Elephant’s ear. Very large, flat fruit with a lot of flesh for each minute of peeling.
+Belo Uvo|a|0|0|~80|65|16|8|heart|w>r|Serbia|SS|The white ear. Pale and mild, eaten fresh or in winter salads.
+Narandžasto Uvo|a|0|0|~85|70|17|8|heart|g>o|Serbia|SS|An orange elephant’s ear for people who want yellow ajvar.
+Palanačka Kapija|a|0|0|~80|60|13|7|heart|g>r|Smederevska Palanka, Serbia|SS|From the vegetable institute in Smederevska Palanka. A processing kapija with deep colour.
+Palanačko Čudo|a|0|0|~85|70|20|6|horn|g>r|Smederevska Palanka, Serbia|SS SV|A long, broad horn from the same town. Good for frying and roasting.
+Palanačka Babura|a|0|0|~75|55|10|8|bell|w>r|Smederevska Palanka, Serbia|SS|A pale stuffing pepper from the same breeders.
+Severija|a|0|0|~80|60|14|7|heart|g>r|Smederevska Palanka, Serbia|SS|Another institute variety grown for its red fillets.
+Moravska Kapija|a|0|0|~85|65|15|7|heart|g>r|Morava valley, Serbia|SS|A local kapija. Use it as you would Kurtovska.
+Makedonka|a|0|0|~85|70|18|6|horn|g>r|North Macedonia|SS|Its seller recommends it for ajvar.
+Ajvarski|a|0|100|~80|70|16|7|heart|g>r|North Macedonia|BC|The best-known ajvar pepper in American catalogues. Rarely, a fruit has some warmth.
+Chervena Chushka|a|0|0|85|65|14|5|horn|g>r|Bulgaria|RE|The name simply means red pepper. Very sweet when roasted.
+Kalugeritsa|a|0|500|~80|60|7|5|cone|g>r|North Macedonia|BC|A small regional pepper, rare outside the Balkans.
+Somborka|a|500|2500|~75|55|11|5|cone|l>r|Sombor, Serbia|SS MK|Yellow, juicy and a bit hot, but not every time. The pickling pepper of northern Serbia.
+Slatka Somborka|a|0|0|~75|55|11|5|cone|l>r|Sombor, Serbia|SS|The same pepper with the risk removed.
+Rezha Macedonian|a|500|5000|~80|65|20|2.5|cork|g>r|North Macedonia|BC HS|Known as *vezena*, embroidered, after the fine cork lines on its skin. The fire varies from plant to plant.
+Leskovačka Vezenka|a|1000|5000|~80|65|18|2.5|cork|g>r|Leskovac, Serbia|SS|The Serbian embroidered horn, also sold as Koziji Rog. Dried in strings and crushed over beans.
+Niška Šipka|a|5000|20000|~80|60|14|2|thin|g>r|Niš, Serbia|SS|A thin, properly hot pepper. Grill it green or dry it red.
+Bulgarian Carrot|a|5000|30000|68|45|8|2|cone|g>o|Bulgaria|RE FE HS VN|Crunchy, orange and hotter than it looks. Early, and small enough for a pot.
+@Paprika and other spice peppers|Thin walls and strong colour, made for drying. Colour matters more than size here, so let them ripen completely on the plant.
+Boldog Hungarian Spice|a|0|1000|71|60|14|3|cone|g>r|Boldog, Hungary|FE RE|A true paprika pepper that dries well even in humid gardens.
+Szegedi 179|a|500|2500|70|60|12|2.5|cone|g>r|Szeged, Hungary|AD|A warmer paprika from the other famous paprika town.
+Leutschauer|a|1000|5000|~80|60|10|3|cone|g>r|Levoča, Slovakia|BC HS|Moved to Hungary in the 1800s. A medium-hot goulash pepper.
+NuMex Garnet|a|0|100|90|75|14|3.5|cone|g>r|New Mexico, USA|RE|Bred for a very deep red powder with no heat.
+Ñora|a|0|500|~85|65|4|4|round|g>r|Murcia, Spain|PW|A small round pepper dried whole. Its pulp flavours romesco and rice.
+Tap de Cortí|a|0|500|~85|60|7|4|cone|g>r|Majorca, Spain|HS|The island’s own paprika pepper, sweet and richly coloured.
+Gorria (Espelette)|a|1500|4000|~80|80|12|3|cone|g>r|Basque Country, France|HS|The variety behind *piment d’Espelette*. Only growers in that area may sell it under the name, but anyone may sow it.
+Aleppo|a|5000|10000|~85|80|10|4|cone|g>r|Syria|BC HS|Half-dried, salted and crushed into oily red flakes with a fruity taste.
+Demre|a|10000|30000|75|80|17|2|thin|g>r|Antalya coast, Turkey|RE|A Turkish market pepper. Hotter than most of its relatives.
+Tunisian Baklouti|a|1000|5000|~75|90|18|3.5|horn|g>r|Tunisia|BC|The usual pepper in harissa. A large and generous plant.
+Berbere|a|500|2000|85|75|12|3|cone|g>r|Ethiopia|RE|Grown for the spice mix of the same name.
+Kashmiri|a|1000|2000|~85|75|12|2|thin|g>r|Kashmir, India|VN|Wrinkled, very red and gentle. It gives colour, and other peppers give the fire.
+Byadgi|a|5000|15000|~90|80|13|1.5|thin|g>r|Karnataka, India|HS|Deeply creased and prized for its colour. Dries to dark red.
+Alma Paprika|a|500|3000|85|50|4|5|flat|w>r|Hungary|RE|Round, thick and juicy. Eat it fresh or pickled, because it’s slow to dry.
+@Wax, cherry and pickling peppers|Peppers with crisp skins that keep their bite in vinegar.
+Hungarian Hot Wax|a|5000|10000|68|60|15|4|cone|l>r|Hungary|FE BC HS VN|The best first hot pepper for a cool climate. Ripens when others are still thinking about it.
+Black Hungarian|a|5000|10000|~75|75|8|3|blunt|k>r|Hungary|BC RE RS HS|Purple flowers and glossy black fruit. As easy as a jalapeño and better looking.
+Szentesi Cherry|a|5000|15000|75|55|3|3|round|g>r|Szentes, Hungary|AD|A hot cherry pepper for jars and for goulash.
+Greek Pepperoncini|a|100|500|65|65|10|3|cone|l>r|Greece|FE|The wrinkled yellow-green pickle beside your souvlaki.
+Golden Greek Pepperoncini|a|100|1000|62|65|9|3|cone|l>r|Greece|RE|An early strain of the same thing.
+Cascabella|a|1500|4500|85|60|4|2|cone|l>r|Mexico and the western USA|RE|Small, waxy and pale. A favourite pickle in burger bars.
+Santa Fe Grande|a|500|700|85|60|9|4|cone|l>r|United States|RE BC|Shown at its catalogue heat. Other sellers list the same name at up to 5,000 SHU.
+Beaver Dam|a|500|1000|80|45|15|6|horn|g>r|Hungary, by way of Wisconsin|FE RE|Carried to Wisconsin in 1912. Crunchy, warm and good for stuffing.
+Maria Nagy’s Transylvanian|a|1000|5000|70|60|11|4|cone|l>r|Transylvania, Romania|AD|A family variety that ripens fast and fruits heavily.
+@Peppers to blister and share|Picked small and green, fried whole, salted, eaten with the fingers. One in ten may surprise you.
+Padrón|a|0|2500|65|65|5|2.5|blunt|g>r|Galicia, Spain|BC GI PW RS|Pick at 5 cm. Bigger or thirstier ones are more often hot.
+Shishito|a|50|200|60|60|9|2|thin|g>r|Japan|FE BC RE RS|Thin skin that blisters in two minutes. Rarely, one bites.
+Gernika|a|0|500|50|70|8|2.5|blunt|g>r|Basque Country, Spain|AD|The Basque answer to Padrón, a bit longer and usually mild.
+Fushimi|a|0|100|80|65|15|1.5|thin|g>r|Kyoto, Japan|RE HS|Long, narrow and sweet. Grill it and add soy sauce.
+Manganji|a|0|100|~75|80|15|3.5|thin|g>r|Maizuru, Kyoto, Japan|BC|Larger and fleshier than Fushimi. Kyoto cooks treat it as a vegetable in its own right.
+Ise|a|0|100|60|70|13|2|thin|g>r|Mie, Japan|AD|Similar to Fushimi, and very productive.
+Murasaki Purple|a|0|100|~75|65|13|2|thin|p>r|Nara, Japan|BC|Violet skin that turns green when you cook it.
+@Jalapeños and serranos|Mexico’s everyday fresh chillies, and the easiest hot peppers there are.
+Early Jalapeño|a|4000|6500|65|60|8|3|blunt|g>r|Mexico|FE RS|Our example plant, Stable. Early, tough and generous.
+Jalapeño Craig’s Grande|a|3000|5000|70|75|10|4|blunt|g>r|Mexico and the United States|BC RE|Large and thick-walled, for stuffing and for chipotle.
+Jalapeño TAM|a|500|1500|~70|60|8|3|blunt|g>r|Texas, USA|BC|Bred for the jalapeño taste with much less fire.
+Jalapeño Zapotec|a|3000|8000|~80|75|10|4|cork|g>r|Oaxaca, Mexico|BC|Heavily corked skin and a strong flavour. The cracks are a good sign.
+Goliath Jalapeño|a|3000|8000|68|75|11|4.5|blunt|g>r|Bred in the United States|RE HS|A big hybrid for poppers.
+Biker Billy|a|10000|30000|85|65|9|4|blunt|g>r|Bred in the United States|RE|A jalapeño with serrano manners.
+NuMex Lemon Spice|a|15000|30000|65|60|8|3|blunt|g>y|New Mexico, USA|BC VN|A yellow jalapeño. The first of three colours from the same breeders.
+NuMex Pumpkin Spice|a|20000|50000|~70|60|8|3|blunt|g>o|New Mexico, USA|BC VN|The middle sister, in deep orange.
+NuMex Orange Spice|a|50000|80000|65|60|7|2.5|blunt|g>o|New Mexico, USA|BC VN|Ten times a normal jalapeño. Label it well.
+Brown Jalapeño|a|2500|8000|~75|65|8|3|blunt|g>b|Mexico|BC HS PS|Ripens to brown, with a slightly smoky-sweet taste.
+Nadapeño|a|0|0|90|60|8|3|blunt|g>r|Bred in the United States|BC RE|A jalapeño with the heat taken out.
+Fooled You|a|0|0|85|65|8|3|blunt|g>r|Bred in the United States|RE VN|A heatless hybrid that makes salsa for children possible.
+Serrano Tampiqueño|a|10000|23000|78|80|6|1.3|blunt|g>r|Tamaulipas, Mexico|BC RE|Thin-skinned and bright. Needs no peeling, so it goes straight into salsa.
+Hidalgo Serrano|a|6000|17000|75|75|6|1.5|blunt|g>r|Mexico|FE RE|An early serrano that copes with cooler gardens.
+Purple Serrano|a|10000|25000|85|80|6|1.5|blunt|p>r|Mexico|RE|Dark violet pods against green leaves.
+Farmer’s Market Jalapeño|a|3000|8000|~75|70|9|3.5|blunt|g>r|United States|HS|Selected from market fruit for size and a heavy crop.
+@Mexican chillies for drying|These have two names: one fresh, one dried. A poblano becomes an ancho, and a chilaca becomes a pasilla. The drying is where the flavour comes from.
+Poblano (ancho)|a|500|1500|75|80|12|7|heart|g>r|Puebla, Mexico|BC HS|Dark green for rellenos, dried red for mole. Large plants that like space.
+Mulato Isleño|a|1000|1500|76|85|14|7|heart|g>b|Mexico|RE HS|The brown sister of the poblano. Its dried form tastes of chocolate and liquorice.
+Pasilla Bajío (chilaca)|a|1000|2500|85|80|22|2.5|thin|g>b|Central Mexico|RE VN|Long and dark. Dried, it’s one of the three classic mole chillies.
+Guajillo|a|2500|5000|75|80|12|3|cone|g>r|Mexico|SA|Leathery, red and tangy when dry. Mirasol is its fresh name.
+Cascabel|a|1000|2500|85|70|3|3|round|g>r|Mexico|RE|Dried, the seeds rattle inside, which is how it got its name.
+Chile de Árbol|a|15000|30000|75|110|7|1|thin|g>r|Jalisco, Mexico|RE HS|A small tree covered in thin red pods. Dries on the plant.
+Costeño|a|5000|15000|75|80|7|2|cone|g>r|Coast of Oaxaca and Guerrero, Mexico|RE|Thin-walled and fruity. Hard to buy dried outside Mexico.
+Costeño Amarillo|a|1000|5000|75|80|7|2|cone|g>o|Oaxaca, Mexico|RE PW|Amber pods with a hint of citrus, for yellow mole.
+Chilhuacle Negro|a|1500|3000|95|85|7|7|bell|g>b|Cañada region, Oaxaca, Mexico|BC AD|The rare heart of black mole. Slow, and at risk from grey mould in damp autumns.
+Chilhuacle Amarillo|a|1500|3000|85|85|7|6|bell|g>o|Oaxaca, Mexico|RE|The amber version, as rare as the black one.
+Chilcostle Rojo|a|5000|30000|85|80|13|3|thin|g>r|Oaxaca, Mexico|RE|A red mole chilli that most Mexican markets no longer carry.
+@New Mexican and Anaheim types|Long, mild to medium pods for roasting. A New Mexican restaurant asks “red or green?”, and both answers are the same plant.
+Anaheim|a|500|2500|78|75|18|4|horn|g>r|New Mexico, then California|FE BC HS|The mild one. Roast, peel, and stuff or chop.
+NuMex Heritage Big Jim|a|2000|4000|80|75|25|5|horn|g>r|New Mexico, USA|BC VN RE|Among the longest pods of any pepper, up to 30 cm.
+NuMex 6-4|a|300|2000|70|75|17|4|horn|g>r|New Mexico, USA|SS|A dependable old variety, also sold in Serbia as “numex 64”.
+Sandia|a|5000|9000|75|85|17|4|horn|g>r|New Mexico, USA|RE|For people who find Anaheim dull.
+Lumbre|a|8000|10000|75|75|13|4|horn|g>r|Hatch valley, New Mexico, USA|RE HS|The hot end of the roasting types.
+Chimayó|a|4000|6000|65|60|14|3|horn|g>r|Chimayó, New Mexico, USA|RE AD|A mountain landrace that ripens early. Dried, it’s sweet and earthy.
+@Cayennes and long hot peppers|Thin pods that dry on a string in your kitchen. One plant gives a year’s supply of flakes.
+Cayenne Long Slim|a|30000|50000|75|70|14|1.2|thin|g>r|French Guiana by name, India by volume|RE BC|The spice-rack pepper. Easy and heavy-cropping.
+Golden Cayenne|a|30000|50000|75|75|14|1.5|thin|g>y|Bred in the United States|RE VN|Yellow flakes that look harmless.
+Purple Cayenne|a|20000|50000|~75|75|13|1.3|thin|p>r|Bred in the United States|VN|Violet pods and dark stems.
+Ring of Fire|a|50000|70000|60|50|9|1|thin|g>r|United States|VN|An early cayenne for short summers and small pots.
+Joe’s Long Cayenne|a|15000|30000|~85|85|25|1.5|thin|g>r|Calabria, by way of Canada|VN|Extremely long, thin pods that dry in days.
+Carolina Cayenne|a|50000|100000|85|85|14|2|thin|g>r|South Carolina, USA|RE|Hotter than normal, and bred to resist root-knot nematodes.
+Cowhorn|a|2500|5000|90|80|22|3.5|horn|g>r|Southern United States|RE|A thick, curved cayenne type for frying and pickling.
+Goat Horn|a|15000|50000|85|65|13|2|horn|g>r|East Asia|RE|Curved, glossy and good in stir-fries.
+Lilac Cayenne|a|20000|50000|~75|70|12|1.3|thin|p>r|Not recorded|HS|Pale lilac pods that end red.
+Buena Mulata|a|30000|50000|75|65|16|1.5|thin|p>r|Pennsylvania, USA|BC RE HS|Purple, then salmon, then red. Saved from oblivion by the folk artist Horace Pippin.
+Fish|a|5000|30000|80|60|6|2|blunt|w>r|African American cooks of the Chesapeake|BC FE HS VN|White-striped leaves and pods, used for pale fish sauces. A piece of history that also looks great on a balcony.
+Calabrian Diavolicchio|a|30000|50000|~85|50|3|1|bird|g>r|Diamante, Calabria, Italy|RE|“Little devil”. Upright clusters for Calabrian chilli paste.
+Peter Pepper|a|10000|23000|~85|60|9|3|blunt|g>r|Louisiana and Texas, USA|VN|Famous for its shape, which this book leaves to your imagination. A decent pickling pepper too.
+Lombok|a|10000|20000|~80|75|13|1.5|thin|g>r|Lombok, Indonesia|HS|The red pepper of Indonesian and Dutch-Indonesian cooking.
+@Peppers of South and East Asia|Chillies reached Asia only about five centuries ago, and look what happened.
+Thai Red Chili|a|50000|100000|90|50|5|0.8|bird|g>r|Thailand|BC HS|Small, upright and fierce. A single pot plant can give a hundred pods.
+Super Chili|a|30000|50000|75|50|6|1|bird|g>r|Bred in the United States|RE HS|A compact hybrid that fruits even in a mediocre summer.
+Purple Thai|a|50000|100000|~95|75|3|0.7|bird|p>r|Southeast Asia|HS|Violet pods that finish red.
+Prik Chi Faa|a|5000|15000|70|70|12|1.5|thin|g>r|Thailand|AD|The mild one in Thai cooking, though that’s relative.
+Prik Kee Noo Suan|a|50000|100000|~95|60|2.5|0.6|bird|g>r|Thailand|HS|The tiny garden chilli. Aromatic and very hot.
+Cheongyang|a|4000|12000|~80|85|9|1.3|thin|g>r|South Korea|HS|The hot pepper in a Korean stew, picked green.
+Hong Gochu|a|1500|10000|75|90|14|2|thin|g>r|Korea|AD|For gochugaru, the red flakes in kimchi. Dries well in a dehydrator.
+Takanotsume|a|20000|50000|~85|55|5|0.8|bird|g>r|Japan|HS PW|“Hawk’s claw”. The upright red pods in Japanese pickles.
+Santaka|a|40000|50000|~80|60|5|1|bird|g>r|Japan|PW RE|Close to Takanotsume, and just as useful in a wok.
+Chi-Chien|a|30000|50000|75|60|5|1|bird|g>r|China|RE|Points straight up, like the other “facing heaven” types.
+Hangjiao 5 Helix Nebula|a|1000|5000|~85|75|25|2.5|cork|g>r|China|HS|A very long, twisted pod from China’s space-seed programme. The seeds’ ancestors really did go to orbit.
+Ho Chi Minh|a|20000|30000|68|65|7|1.3|cone|g>y|Vietnam|FE|Bright yellow, early and hot.
+Dundicut|a|30000|65000|~85|60|2|1.5|round|g>r|Sindh, Pakistan|PW|Little red teardrops, usually sold dried.
+Guntur Sannam|a|35000|40000|~90|80|10|1.3|thin|g>r|Andhra Pradesh, India|HS|One of the most traded chillies in the world. This is what “chilli powder” often means.
+Pusa Jwala|a|20000|50000|~75|70|10|1|thin|l>r|India|HS|“Flame”. Bred in New Delhi and grown mostly in Gujarat. Wrinkled finger peppers, usually eaten green with a meal.
+Kaddi Mirchi|a|5000|15000|~85|75|14|1|thin|g>r|North Karnataka, India|BC|“Stick chilli”, for drying and for colour.
+Dalle Khursani|c|100000|350000|~100|75|2.5|2.5|round|g>r|Sikkim and Nepal|HS|Round, red and pickled in every Himalayan kitchen. Its family tree is still disputed, so it's filed here by origin.
+Sriracha|a|3000|6000|70|75|15|3|blunt|g>r|Bred in the United States|RE|A fat red jalapeño type, meant for the sauce it’s named after.
+Botan Kosho|a|1000|5000|~80|60|6|5|bell|g>r|Shinshu highlands, Japan|BC|A small, wrinkled mountain pepper with a peony-shaped tip.
+@Small and ornamental|Compact, colourful and edible, though most taste of heat and little else. If a garden centre sold it as decoration, don’t eat that plant, because it may have been treated.
+Bolivian Rainbow|a|10000|30000|85|65|2.5|1.3|bird|p>y,o,r|Bolivia|RE HS VN PW|Purple, yellow, orange and red all at once. A living progress bar.
+NuMex Twilight|a|30000|50000|120|45|2|1.3|bird|p>y,o,r|New Mexico, USA|VN PW|The same colour show on a neater plant.
+NuMex Easter|a|5000|30000|~85|25|1.5|1.2|bird|p>y,o|New Mexico, USA|PW|Pastel clusters on a plant shorter than a school ruler.
+Chinese Five Color|a|5000|30000|85|75|4|1.8|cone|p>w,y,o,r|China|BC RE PW|Five colours, and hotter than a jalapeño.
+Black Pearl|a|10000|30000|90|45|2|2|round|k>r|USDA, United States|RE|Black leaves and black round pods. A prize-winning border plant.
+Black Olive|a|20000|45000|80|50|2.5|1.5|oval|k>r|Southern United States|RE|Looks like an olive for weeks, and then doesn’t.
+Black Prince|a|10000|30000|85|60|3|1.5|oval|k>r|Not recorded|RE HS|Dark stems, dark leaves, red finish.
+Filius Blue|a|30000|58000|85|40|2|1.2|oval|p>r|Not recorded|BC RE|Blue-violet pods that are at their hottest before they turn red.
+Prairie Fire|a|30000|80000|~80|20|2|0.7|bird|w>y,r|Not recorded|VN RS|Fits on a windowsill and gives dozens of tiny pods.
+Basket of Fire|a|50000|80000|~80|30|4|1|bird|w>y,o,r|Bred in the United Kingdom|VN|Trails over the edge of a hanging basket.
+Pretty in Purple|a|5000|15000|~85|60|2|1.3|oval|p>o,r|United States|RS|Purple stems, leaves, flowers and fruit.
+Explosive Ember|a|30000|50000|85|35|2.5|1|bird|p>o,r|Bred in the United States|RE VN HS|Dark foliage and purple pods with a real bite.
+Trifetti (Purple Tiger)|a|5000|10000|~85|50|2.5|1.5|cone|p>r|United States|HS|White, green and violet leaves. The pods are almost an afterthought.
+Candlelight|a|10000|30000|85|35|2|0.7|bird|g>o,r|United States|RE HS|Bundles of upright pods like tiny candles.
+Aurora|a|20000|50000|85|30|3|1.2|bird|p>o,r|Not recorded|RE|Lavender to orange to red on a pot-sized plant.
+Pequin|a|50000|100000|100|90|1.5|0.7|bird|g>r|Mexico|SA HS|One step away from the wild chiltepin. Nutty, smoky and long-lived.
+@Capsicum chinense: aroma without the fire|The smell of a habanero, with little or none of the pain. These are the best argument for this species, and cooks underrate them.
+Habanada|c|0|0|100|75|7|3|lantern|g>o|Bred in New York, USA|BC FE PS|A habanero without heat. Melon, apricot and flowers. Try it raw.
+NuMex Suave Orange|c|100|800|100|75|5|4|lantern|g>o|New Mexico, USA|RE VN|A barely warm habanero for people who want to know what the fuss is about.
+NuMex Trick or Treat|c|0|0|95|75|5|4|lantern|g>o|New Mexico, USA|VN|No heat at all. Named by someone with a sense of humour.
+Ají Dulce|c|0|1000|90|80|4|3|bonnet|g>r|Venezuela and the Caribbean|RE|The base of Venezuelan and Puerto Rican sofrito. A plant or two won’t be enough.
+Ají Cachucha|c|0|1000|~95|75|3|4|bonnet|g>r|Cuba|BC|The Cuban cousin, shaped like a little cap.
+Biquinho Red|c|500|1000|90|60|2.5|1.5|drop|g>r|Minas Gerais, Brazil|BC RE PS|“Little beak”. Pickled whole, it’s the best bar snack in Brazil.
+Biquinho Yellow|c|500|1000|90|60|2.5|1.5|drop|g>y|Minas Gerais, Brazil|BC RE PS|The yellow one. Plant both and mix the jars.
+Cheiro Roxa|c|10000|60000|~95|70|2.5|3|bonnet|p>pe|Northern Brazil|BC RE VN|Lilac to pink, with a strong perfume. Heat varies a lot between sources.
+Tobago Seasoning|c|0|500|~95|75|5|3|lantern|g>r|Tobago|BC|Caribbean seasoning pepper: all aroma, hardly any bite.
+Grenada Seasoning|c|0|1000|100|75|4|3|lantern|g>y|Grenada|RE|Pale yellow pods for green seasoning and stews.
+Sweet Bonnet|c|0|500|100|75|4|4|bonnet|g>r|Caribbean|BC RE|A Scotch Bonnet you can eat like an apple.
+Arroz con Pollo|c|0|500|~90|60|3|4|bonnet|g>r|Cuba and the Caribbean|BC|Named after the dish it belongs in.
+@Capsicum chinense: habaneros, bonnets and their relatives|Now it gets serious. Start these early, keep them warm, and wear gloves.
+Orange Habanero|c|100000|350000|90|75|4|3|lantern|g>o|Yucatán, Mexico|FE|Our second example plant, Beta. Apricot, citrus and a slow, rising burn.
+Caribbean Red|c|300000|400000|100|90|4|3|lantern|g>r|Caribbean and Yucatán|RE VN|A hotter red habanero, and a heavy cropper.
+Red Savina|c|350000|577000|~100|80|5|3.5|lantern|g>r|California, USA|BC PW HS|World record holder from 1994 to 2006. Still too hot for most uses.
+Chocolate Habanero|c|300000|575000|100|80|5|3.5|lantern|g>b|Jamaica|BC RE|Smoky and dark, and good in a jerk marinade. Also sold as Congo Black.
+White Habanero|c|100000|400000|100|70|3|1.5|bird|g>w|Peru and Mexico|RE|Small creamy pods in large numbers. Good for clear or pale sauces.
+Peach Torch Habanero|c|100000|350000|90|75|4|3|lantern|g>pe|Bred in Oregon, USA|AD|Bred by a small organic seed grower for cooler gardens.
+Scotch Bonnet MOA Yellow|c|100000|350000|~100|80|4|4.5|bonnet|g>y|Jamaica|RE BC|The Jamaican original. Sweeter and fruitier than a habanero.
+Scotch Bonnet Red|c|100000|350000|100|80|4|4.5|bonnet|g>r|Jamaica|RE PS VN|The red form, for jerk and pepper sauce.
+Scotch Bonnet Chocolate|c|100000|350000|100|80|4|4.5|bonnet|g>b|Jamaica|RE|A brown bonnet with a deeper, earthier taste.
+Fatalii Yellow|c|125000|325000|100|80|7|3|lantern|g>y|Central African Republic|RE HS|Sharp lemon and instant heat. Many people’s favourite for a yellow sauce.
+Fatalii White|c|125000|325000|100|75|6|2.5|lantern|g>w|Bred from the African type|RE|Paler, with the same citrus.
+Datil|c|100000|300000|~100|75|8|2|cone|g>o|St Augustine, Florida, USA|BC|One town’s pepper. Sweet, fruity and rare elsewhere.
+Limón|c|100000|350000|~95|75|3|1.5|cone|g>y|Limón, Costa Rica|PW|Tiny lemon-yellow pods with a lemon taste.
+Hot Paper Lantern|c|100000|350000|90|75|8|3|lantern|g>r|Bred in the United States|RE VN|A habanero for the north, ripening weeks before others.
+Devil’s Tongue Yellow|c|125000|400000|100|85|6|2.5|wrinkled|g>y|Pennsylvania, USA|RE|Found on an Amish farm. Close to Fatalii in taste and force.
+Ají Charapita|c|30000|100000|~110|60|0.7|0.7|round|g>y|Peruvian Amazon|BC FA|Yellow beads the size of a pea. Expensive in shops because each one is picked by hand. You’ll find out why.
+Ají Panca|c|500|1500|~100|100|11|3|cone|g>b|Coast of Peru|HS|Mild, burgundy and smoky. Dried, it’s half of Peruvian cooking.
+Cumari do Pará|c|30000|60000|90|65|2|0.8|oval|g>y|Pará, Brazil|RE|Small yellow ovals for pickling in oil or cachaça.
+Bonda Man Jacques|c|200000|315000|100|80|6|2.5|lantern|g>y|Guadeloupe and Martinique|RE|The French Caribbean’s house pepper. The name isn’t polite in Creole.
+Bode Red|c|20000|50000|90|70|1.5|1.5|round|g>r|Goiás, Brazil|RE PS|Little red marbles for beans and pickles.
+Aribibi Gusano|c|100000|300000|~95|50|3|0.8|cork|g>w|Bolivia|VN|“Caterpillar”. Pale, crinkled and much stronger than it looks.
+@Capsicum chinense: superhots|Above about 800,000 SHU a pepper is an ingredient to be measured, not eaten. Read the safety box in Chapter 5 first. Growing one is enough for a household, and for its neighbours.
+Bhut Jolokia Red|c|800000|1041427|120|90|7|3|wrinkled|g>r|Assam and Nagaland, India|BC HS VN|The ghost pepper. The first one measured above a million.
+Bhut Jolokia Chocolate|c|800000|1000000|120|90|7|3|wrinkled|g>b|Northeast India|BC RE|Smoky and slower to ripen.
+Bhut Jolokia Peach|c|800000|1000000|120|90|7|3|wrinkled|g>pe|Selected from the Indian type|BC RE|The same force in a softer colour.
+Bhut Jolokia White|c|800000|1000000|120|90|6|2.5|wrinkled|g>w|Selected from the Indian type|RE FA|Ripens cream-white, and germinates slowly.
+Bhut Orange Copenhagen|c|500000|900000|90|80|6|3|wrinkled|g>o|Copenhagen, Denmark|RE HS PS|A mutation found in a Danish greenhouse. Early for its class.
+Naga Morich|c|800000|1000000|100|90|6|3|wrinkled|g>r|Bangladesh|RE FA VN|The Bangladeshi cousin of the ghost, often eaten green with rice.
+King Naga|c|800000|1200000|100|90|6|3|wrinkled|g>r|Northeast India and Bangladesh|RE|A close relative with thick, rough pods.
+Naga Viper|c|900000|1382118|100|90|5|3|wrinkled|g>r|Cumbria, England|RE|Record holder for a few months in 2011. Not a stable variety, so plants differ.
+7 Pot Yellow|c|800000|1200000|~110|100|5|4.5|wrinkled|g>y|Trinidad|BC|One pod is said to season seven pots of stew.
+7 Pot Brain Strain Yellow|c|1000000|1600000|~110|90|5|5|wrinkled|g>y|Selected in North Carolina, USA|VN RE|Knobbly like the organ it’s named after.
+7 Pot Chocolate (Douglah)|c|1000000|1850000|~110|90|6|4|wrinkled|g>b|Trinidad|BC|Among the hottest brown peppers, and one of the better tasting.
+7 Pot White|c|700000|950000|100|80|5|3.5|wrinkled|g>w|Trinidad type|RE|A rarer pale form.
+Trinidad Scorpion|c|800000|1400000|120|90|5|5|tail|g>r|Trinidad|BC|The one with the sting at the tip.
+Trinidad Scorpion Butch T|c|800000|1463700|120|90|5|5|tail|g>r|Mississippi, USA, and Australia|SA|Record holder from 2011 to 2013.
+Trinidad Moruga Scorpion|c|1200000|2000000|120|100|5|5|tail|g>r|Moruga, Trinidad|VN|Sweet for two seconds.
+Chocolate Trinidad Scorpion|c|800000|1400000|~120|90|5|4.5|tail|g>b|Trinidad type|BC|The brown one.
+Carolina Reaper|c|1400000|2200000|110|100|5|4.5|tail|g>r|South Carolina, USA|RE FA VN PW|World record holder from 2013 to 2023, with an average of 1.64 million. The hottest name most people can buy real seed for.
+Carolina Reaper Chocolate|c|1400000|2200000|110|100|5|4.5|tail|g>b|Selected from Reaper|RE|A darker sister. Check the seller, because many are crosses.
+Apocalypse Scorpion|c|900000|1450000|~115|90|6|4|tail|g>r|Italy|BC|Selected by Italian growers, and known for reliable ripening.
+Primotalii|c|1000000|2000000|100|90|7|3.5|tail|g>r|Bred in the United States|RE FA|Fatalii crossed with 7 Pot Primo. Long tail, sharp citrus.
+Death Spiral|c|800000|1300000|~110|80|5|4|wrinkled|g>r|United Kingdom|BC|Twisted pods that look as if they were wrung out.
+Bhutlah Chocolate|c|1500000|2000000|120|90|5|4|tail|g>b|Bred in the United States|RE|Ghost crossed with Douglah. Its fans claim more than the lab does.
+Komodo Dragon|c|1000000|1400000|110|85|5|4|wrinkled|g>r|Bedfordshire, England|RE|A supermarket superhot in Britain, with a delayed burn.
+Armageddon|c|1000000|1300000|75|75|4|4|wrinkled|g>r|Bred in England|RE|An F1 hybrid superhot, which means it’s early and even.
+@Capsicum baccatum: the ajíes|Tall, late and generous plants with fruity, crisp pods. They’re the most underrated group in this book. You’ll know the flowers by the green-gold spots.
+Ají Amarillo|b|30000|50000|100|140|13|2.5|cone|g>o|Peru|HS|The taste of Peruvian food. Tall and slow, so it needs your whole season.
+Lemon Drop|b|15000|30000|100|90|6|1.3|cone|g>y|Peru|BC RS SA|Pure citrus with a quick heat and few seeds. The best first ají.
+Ají Pineapple|b|15000|30000|~90|100|7|1.5|cone|g>y|South America|HS|Close to Lemon Drop, a bit sweeter.
+Ají Mango|b|5000|30000|~95|110|8|2|cone|g>o|South America|BC|Thick, juicy and tropical.
+Ají Cristal|b|10000|30000|75|90|8|2.5|cone|w>o,r|Curicó, Chile|BC AD HS|Used waxy green for pebre, Chile’s table salsa.
+Ají Colorado|b|10000|30000|90|100|12|2|cone|g>r|Peru and Bolivia|AD PS RE|For red anticucho marinades and for drying.
+Ají Fantasy|b|3000|10000|~90|100|4|6|bishop|l>y|Finland, from South American seed|BC PS HS|Sweet, crisp and barely hot. Bred by a Finnish grower for northern summers.
+Ají Norteño|b|10000|30000|90|100|9|2|cone|g>r,o,y|Northern Peru|RE HS PW|Eaten fresh with seafood. Heavy crops late in the year.
+Ají Omnicolor|b|30000|50000|85|70|6|2|cone|w>o,r|Peru|RE HS VN PW|Cream, violet, orange and red together on a low, wide plant.
+Ají Guyana|b|10000|30000|~90|90|7|1.5|cone|g>o|Guyana|HS|Slim orange pods with a fruity taste.
+Ají Melocotón|b|5000|30000|~95|100|7|2|cone|g>pe|Peru|HS|“Peach”, by colour and by smell.
+Ají Marchant|b|5000|20000|65|75|9|2.5|cone|w>o,r|Chile|AD PS|Early for its species. Traditionally pickled.
+Ají Benito|b|10000|30000|90|100|6|1.5|cone|g>r|Bolivia|RE|A shiny Bolivian pepper for llajua salsa.
+Criolla Sella|b|20000|30000|85|60|5|1|cone|g>o|Bolivia|RE PW FA|A compact ají that manages in a pot. Citrus and smoke when dried.
+Bishop’s Crown|b|5000|15000|90|120|4|7|bishop|g>r|Barbados and Brazil|RE HS FA PW|A three-cornered hat. The wings are sweet and the centre is hot.
+Brazilian Starfish|b|10000|30000|90|100|3|5|bishop|g>r|Brazil|BC RE HS VN|Weeping branches and flat, star-shaped, very fruity pods.
+Sugar Rush Peach|b|15000|50000|80|110|9|2.5|cone|w>pe|Finland, then Wales|BC HS PS RE AD|A chance cross in a Finnish greenhouse, developed by a grower in Wales and now grown all over the world. Loose seeds, high sugar, real heat.
+Sugar Rush Cream|b|15000|50000|~95|110|9|2.5|cone|g>w|Finland, then Wales|HS|The pale sister.
+Sugar Rush Stripey|b|15000|50000|~100|110|9|2.5|cone|w>pe,r|United States, from the Welsh type|HS RE|A striped mutation of the Peach, spotted by an American grower. No two pods are alike.
+Inca Red Drop|b|5000|15000|90|100|2.5|2|drop|g>r|Peru|HS RE|Cherry-sized drops for jars and skewers.
+Christmas Bell|b|5000|15000|100|130|5|5|bishop|g>r|Brazil|RE VN|Bell-shaped pods hanging from a small tree.
+Pimenta Barra do Ribeiro|b|5000|15000|~95|100|4|2.5|drop|g>r|Rio Grande do Sul, Brazil|BC HS|Crisp and lightly hot, from the south of Brazil.
+Trepadeira Werner|b|5000|15000|~100|180|3|2|drop|g>r|Brazil|BC FA|“Climber”. Give it a trellis and stand back.
+Queen Laurie|b|10000|30000|~95|100|5|3|bishop|g>r|Not recorded|HS|A collector’s ají with ruffled pods.
+@Capsicum frutescens: small, upright and hot|Bushes with little pods that point at the sky and come off the stem with a light pull. They love heat and humidity.
+Tabasco|f|30000|50000|81|100|4|0.9|bird|l>o,r|Tabasco, Mexico, then Louisiana, USA|BC VN HS|The pepper in the bottle since the 1860s. Juicy, which is why it makes sauce and doesn’t dry well.
+Malagueta|f|60000|100000|~100|90|3|0.7|bird|g>r|Brazil and Portugal|PS|Pickled in oil and vinegar on every Brazilian table.
+Malawi Bird’s Eye (piri piri)|f|100000|175000|~100|90|2.5|0.6|bird|g>r|Southern Africa|HS|Carried to Africa by the Portuguese. This is piri piri.
+Zimbabwe Bird’s Eye|f|100000|175000|~105|90|2|0.6|bird|g>r|Zimbabwe|HS|Smaller still, and stronger.
+Siling Labuyo|f|80000|100000|90|90|2|0.6|bird|g>r|Philippines|RE|The native Filipino chilli. Shops often sell Thai peppers under its name.
+Angkor Sunrise|f|50000|100000|100|80|3|0.8|bird|l>o,r|Cambodia|RE|From lime through orange to red.
+Hawaiian|f|50000|100000|~95|90|2.5|0.7|bird|g>r|Hawaii, USA|HS|*Nīoi*, for chilli pepper water, which is on page [[water]].
+Madre de Ríos|f|30000|60000|~100|90|3|0.8|bird|g>r|Not recorded|FA|A collector’s frutescens with a fruity edge.
+@Capsicum pubescens: the rocotos|Hairy leaves, purple flowers, black seeds and flesh as thick as a bell’s. They want what other peppers hate: cool, bright days. In a warm lowland summer they flower for months and set fruit only in autumn. Keep them for years.
+Rocoto Red|p|30000|50000|120|150|5|5|round|g>r|Peru and Bolivia|RE VN|The one for *rocoto relleno*. Looks like a tomato, and that has ended badly for many people.
+Rocoto Arequipa Giant|p|30000|50000|~130|160|7|6|round|g>r|Arequipa, Peru|FA|The largest fruit, for stuffing.
+Rocoto Marlene|p|30000|50000|~120|120|5|4|oval|g>r|Selected in Europe|FA HS|Known among growers for setting fruit better than most in ordinary gardens.
+Manzano Orange|p|12000|30000|~120|150|5|5|round|g>o|Highlands of Mexico|HS|The Mexican rocoto, sliced with onion and lime.
+Manzano Yellow|p|12000|30000|~120|150|5|5|round|g>y|Highlands of Mexico|FA|Milder than most reds.
+Rocoto White|p|20000|50000|~130|140|5|4|oval|g>w|Peru|FA|Rare, pale and just as strong.
+Rocoto Brown|p|30000|50000|~115|140|5|4.5|oval|g>b|Andes|RS|Its British seller describes it as early for a rocoto.
+Alberto’s Locoto|p|20000|50000|~120|150|4|4|round|g>r|Bolivia|RS|Kept alive over many winters by the family that gave it its name.
+San Isidro|p|20000|50000|~125|150|4|4|round|g>r|Costa Rica|HS|From mild highlands, so it dislikes both frost and July.
+Ají Oro|p|20000|50000|~120|140|5|4.5|round|g>o|Bolivia and Peru|HS|A golden-orange rocoto.
+@Wild and half-wild|Small pods, slow seeds, strange flowers. Grow them out of curiosity. Several are rare in nature, so buy from growers and don’t collect.
+Chiltepin (tepin)|w|50000|100000|120|90|0.8|0.8|round|g>r|Sonora, Mexico, and the southern USA|BC RE HS VN|The wild mother of *Capsicum annuum*. Birds sow it. You’ll need more patience than a bird does.
+Capsicum baccatum var. baccatum|w|30000|60000|~120|120|0.9|0.7|round|g>r|Bolivia, Peru and Brazil|FA|Sold as *C. microcarpum*. The wild ají.
+Capsicum praetermissum (Cumari)|w|30000|100000|~120|130|0.8|0.7|round|g>r|Southeastern Brazil|FA HS|White flowers with a violet rim. Harvested from the wild in Brazil and sold in small jars.
+Capsicum chacoense|w|40000|75000|~110|80|2|0.6|bird|g>r|Bolivia, Argentina and Paraguay|FA|Easier than most wild ones. Some plants have hot fruit and others have none, and scientists used that to find out what heat is for.
+Capsicum galapagoense|w|10000|50000|~130|60|0.6|0.6|round|g>r|Galápagos Islands|FA|Furry leaves and tiny fruit, from islands where it’s now rare.
+Capsicum rhomboideum|w|0|0|~130|200|0.7|0.7|round|g>r|Mexico to Peru|RD|Yellow bell-shaped flowers and no heat at all. A distant cousin with a different number of chromosomes.
+Cobincho|w|10000|15000|120|80|1|0.7|oval|g>o|Argentina|RE|Sold as *C. exile*, a name botanists don’t agree on. Small orange beads.

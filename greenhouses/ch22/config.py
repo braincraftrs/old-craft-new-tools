@@ -1,0 +1,6 @@
+SSID = "your network"
+PASSWORD = "your password"
+BROKER = "192.168.1.10"
+NAME = "climate1"
+USER = "house"
+MQTT_PASSWORD = "another password"
