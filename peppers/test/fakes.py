@@ -17,13 +17,17 @@ class ADC:
     ATTN_11DB = 3; source = staticmethod(lambda: 2000)
     def __init__(self, pin, atten=None): pass
     def read_uv(self): return int(ADC.source() * 1000)
+class WDT:
+    last = None
+    def __init__(self, timeout): WDT.last = self; self.timeout, self.t, self.longest = timeout / 1000, clock[0], 0.0
+    def feed(self): self.longest = max(self.longest, clock[0] - self.t); self.t = clock[0]
 class DS:
     temp = staticmethod(lambda: 20.0)
     def __init__(self, bus): pass
     def scan(self): return [b"x"]
     def convert_temp(self): pass
     def read_temp(self, p): return DS.temp()
-m = types.ModuleType("machine"); m.Pin, m.ADC = Pin, ADC
+m = types.ModuleType("machine"); m.Pin, m.ADC, m.WDT = Pin, ADC, WDT
 o = types.ModuleType("onewire"); o.OneWire = lambda p: None
 d = types.ModuleType("ds18x20"); d.DS18X20 = DS
 sys.modules.update(machine=m, onewire=o, ds18x20=d)

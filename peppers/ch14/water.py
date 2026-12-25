@@ -8,12 +8,12 @@ DOSE, SOAK = 4, 15 * 60          # seconds of pump, seconds of waiting
 MAX_DOSES = 6                    # per day, whatever the sensor says
 
 power = Pin(25, Pin.OUT, value=0)
-sensor = ADC(Pin(34), atten=ADC.ATTN_11DB)
+sensor = ADC(Pin(34), atten=ADC.ATTN_11DB)   # a resistor ties 34 to GND
 pump = Pin(26, Pin.OUT, value=0)
 
 
 def moisture():
-    """Median of nine readings, in percent. None if the probe is broken."""
+    """Median of nine readings, in percent. None if broken or unplugged."""
     power.on()
     time.sleep_ms(300)
     mv = sorted(sensor.read_uv() // 1000 for _ in range(9))[4]

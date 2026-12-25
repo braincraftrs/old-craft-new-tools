@@ -22,6 +22,8 @@ if __name__ == "__main__":
     print(f"7 days: {min(lv):.0f}% to {max(lv):.0f}%, {n} doses, fault: {w.fault}")
     log, n, w = pot(hose=False)
     print(f"hose fell off: stopped after {n} doses, fault: {w.fault}")
-    fakes.ADC.source = lambda: 3300
-    assert water.moisture() is None; w = water.Waterer(); w.step(None)
+    for mv in (0, 3300):                             # an open pin held at zero, or a short
+        fakes.ADC.source = lambda: mv
+        w = water.Waterer()
+        assert water.moisture() is None and w.step(water.moisture()) is False
     print(f"probe unplugged: fault: {w.fault}")

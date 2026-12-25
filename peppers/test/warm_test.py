@@ -23,9 +23,15 @@ if __name__ == "__main__":
     fakes.DS.temp = lambda: 85.0
     assert warm.soil() is None                       # DS18B20 power-up value
     fakes.DS.temp = lambda: 20.0
-    def stop(seconds): raise KeyboardInterrupt
-    warm.time.sleep, warm.print = stop, lambda *a: None
+    rounds = [0]
+    def nap(seconds):                                # an hour of run(), then Ctrl and C
+        fakes.clock[0] += seconds; rounds[0] += 1
+        if rounds[0] == 180: raise KeyboardInterrupt
+    warm.time.sleep, warm.print = nap, lambda *a: None
     try: warm.run()
     except KeyboardInterrupt: pass
     assert warm.heater.value() == 0                  # stopped with Ctrl and C
     print("faults: heater off in all four cases")
+    dog = fakes.WDT.last
+    assert dog.longest < dog.timeout / 2             # fed in good time, every round
+    print(f"watchdog: fed every {dog.longest:.0f} seconds, restarts the board after {dog.timeout:.0f}")

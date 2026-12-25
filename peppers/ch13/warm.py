@@ -1,6 +1,6 @@
 """Keeps a 12 V heat mat at soil temperature. Runs on an ESP32."""
 import time
-from machine import Pin
+from machine import Pin, WDT
 import ds18x20
 import onewire
 
@@ -34,8 +34,10 @@ def decide(t, on):
 
 def run():
     on = False
+    dog = WDT(timeout=60_000)    # restarts the board if the program hangs
     try:
         while True:
+            dog.feed()
             t = soil()
             on = decide(t, on)
             heater.value(on)
